@@ -4,9 +4,9 @@
     "film.html",              // 1  film
     "records.html#time",      // 2  the archive, in the order taken
     "records.html#flyby",     // 3  by flyby; ↓ once: only the 50 frames NASA published stay lit
-    "records.html#groups",    // 7  the three groups of the reading test
-    "records.html#read",      // 8  a general model describes them (↓ steps: living, one frame, a world, someone / somewhere)
-    "records.html#scale",     // 9  ending: enlargement, the machine changes its mind as the frame grows (CLIP boxes)
+    "records.html#scale",     // 4  enlargement: the machine changes its mind as the frame grows (CLIP boxes, 20 frames)
+    "records.html#groups",    // 5  the three groups; ↓ a general model reads all 547 (green = living)
+    "records.html#read",      // 6  sorted by reading (↓ three close readings, ↓ NASA blue + someone / here / somewhere: the ending)
   ];
   const file = () => location.pathname.split("/").pop() || "index.html";
   const here = () => {
