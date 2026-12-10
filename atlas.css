@@ -323,7 +323,7 @@ a { color: inherit; }
 #stage .rtag.life { background: var(--accent); color: var(--ink); }
 #stage .rtag.world { background: var(--ink); color: var(--ground); }
 #stage .rpub { position: absolute; left: 0; top: 0; pointer-events: none; z-index: 4450; transition: opacity .5s;
-  outline: 2px solid #1f4bff; outline-offset: -2px; }   /* blue: frames NASA's press used */
+  background: #1f4bff; mix-blend-mode: color; }   /* blue mask: frames NASA's press used (flyby ↓, read end) */
 #stage .rend { position: absolute; left: 0; top: 0; pointer-events: none; z-index: 4800; transition: opacity .6s; }
 #stage .rword { font-size: 11px; padding: 4px 7px; }
 #stage img.pdim { opacity: .12; }

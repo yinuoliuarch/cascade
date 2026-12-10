@@ -1122,6 +1122,7 @@
   // The 150 frames it read leave the archive and line up from near (left) to far (right) by ground scale.
   // ↓ steps: 1 what it read as living, 2 what it read as a world, 3 which of them NASA published.
   const RD = window.__READ || null;
+  const PUB_OP = .8;
   let RT = null, rstep = -1, rEls = null, fstep = 0, readZoom = false;
   const mpx = m => (m >= 1000 ? (m / 1000).toFixed(1) + " km" : Math.round(m) + " m") + "/px";
   function readLayout() {
@@ -1200,7 +1201,8 @@
     window.tourStep = d => {
       if (layout === "flyby") {
         const nx = fstep + d; if (nx < 0 || nx > 1) return false;
-        fstep = nx; T.forEach(t => t.img.classList.toggle("pdim", fstep === 1 && !(t.rd && t.rd.g !== "rest"))); dirty = true; return true;
+        fstep = nx; T.forEach(t => t.img.classList.toggle("pdim", fstep === 1 && !(t.rd && t.rd.g !== "rest")));
+        rEls.items.forEach(x => { if (x.pub) { x.pub.style.transitionDelay = "0ms"; x.pub.style.opacity = fstep === 1 ? PUB_OP : 0; } }); dirty = true; return true;
       }
       if (layout === "groups") { const nx = rstep + d; if (nx < 0 || nx > 1) return false; setRead(nx); return true; }
       if (layout !== "read") return false;
@@ -1242,7 +1244,7 @@
       const lag = quiet || zoom ? 0 : Math.round(x.i / n * 900);
       const on = !zoom && ((x.d.c === "life" && look >= 1) || (x.d.c === "world" && look >= 3));
       if (x.box) { x.box.style.transitionDelay = (on ? lag : 0) + "ms"; x.box.style.opacity = on ? x.op : 0; }
-      if (x.pub) { x.pub.style.transitionDelay = (look >= 4 ? lag : 0) + "ms"; x.pub.style.opacity = look >= 4 ? 1 : 0; }
+      if (x.pub) { x.pub.style.transitionDelay = (look >= 4 ? lag : 0) + "ms"; x.pub.style.opacity = look >= 4 ? PUB_OP : 0; }
       x.t.img.classList.toggle("rdim", zoom && x !== rEls.focus);
     });
     const showEnd = { axis: inR && !zoom && !sortedOn, life: inR && !zoom, world: inR && !zoom, mid: sortedOn && !zoom,
@@ -1255,7 +1257,10 @@
     typeTimer = setInterval(() => { n += 1; rEls.say.textContent = q.slice(0, n); dirty = true; if (n >= q.length) clearInterval(typeTimer); }, 28);
   }
   function renderRead() {
-    if (!rEls || rstep < 0 || (layout !== "read" && layout !== "groups")) return;
+    if (!rEls) return;
+    if (layout === "flyby") { rEls.items.forEach(x => { if (!x.pub) return; const [cx, cy, s] = x.t.cur, size = Math.max(1, s * cam.z - 1);
+      x.pub.style.width = x.pub.style.height = size + "px"; x.pub.style.transform = `translate(${sx(cx) - size / 2}px, ${sy(cy) - size / 2}px)`; }); return; }
+    if (rstep < 0 || (layout !== "read" && layout !== "groups")) return;
     rEls.items.forEach(x => {
       const [cx, cy, s] = x.t.cur, size = Math.max(1, s * cam.z - 1), px = sx(cx) - size / 2, py = sy(cy) - size / 2;
       const tr = `translate(${px}px, ${py}px)`;
