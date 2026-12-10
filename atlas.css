@@ -343,3 +343,5 @@ a { color: inherit; }
 #stage .rsay:empty { padding: 0; }
 #stage .rhead.mid { background: #d8d8d3; color: var(--ink); }
 #stage .rmethod { white-space: pre; text-transform: none; }
+
+#stage .sec.head.nasa { background: #1f4bff; color: #fff; }   /* groups: the two NASA rows carry the press blue */

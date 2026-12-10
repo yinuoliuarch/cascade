@@ -274,7 +274,7 @@
     secs.forEach(s => s.e.remove()); secs = [];
     for (const k of ["flyby", "regions", "groups"])
       for (const l of L[k].labels) {
-        const s = { ...l, layout: k, e: el("div", "sec" + (l.head ? " head" : "") + (l.run ? " run" : ""), l.text) };
+        const s = { ...l, layout: k, e: el("div", "sec" + (l.head ? " head" : "") + (l.run ? " run" : "") + (k === "groups" && /^nasa/.test(l.key || "") ? " nasa" : ""), l.text) };
         s.e.style.opacity = 0; s.e.style.display = "none";   // shown by render() in its own layout only
         s.e.title = "follow this group through every arrangement";
         s.e.dataset.sec = secs.length; secs.push(s);
