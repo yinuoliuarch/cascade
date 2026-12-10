@@ -1,0 +1,53 @@
+/* final presentation, Dec 2026: additions on top of present.css */
+
+/* 1 title */
+.title { position: absolute; left: calc(var(--pad) + 16px); bottom: calc(var(--pad) + 22px); }
+.title h1 { margin: 0; font: 800 17vh/.82 var(--sans); letter-spacing: -.05em; }
+.title h2 { margin: 2.2vh 0 0; font: 300 4.4vh/1 var(--sans); letter-spacing: -.01em; }
+.title .by { margin-top: 3.4vh; display: flex; gap: 6px; }
+.title > * { opacity: 0; transform: translateY(8px); transition: opacity 1s, transform 1.2s cubic-bezier(.2,.7,.2,1); }
+.title.on > * { opacity: 1; transform: none; }
+.title.on > :nth-child(2) { transition-delay: .35s; } .title.on > :nth-child(3) { transition-delay: .7s; }
+.cover { position: absolute; right: calc(var(--pad) + 40px); top: 50%; height: 84vh; transform: translate(0, -50%);
+  opacity: 0; transition: opacity 2s; box-shadow: 0 0 0 1px rgba(11,11,11,.12); }
+.cover.on { opacity: 1; }
+
+/* film */
+.dark video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #000; }
+.missing { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+
+/* question */
+.ask { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(78vw, 1200px);
+  font: 300 6.4vh/1.08 var(--sans); letter-spacing: -.02em; text-align: left; opacity: 0; transition: opacity 1.4s; z-index: 5; }
+.ask.on { opacity: 1; }
+.ask b { font-weight: 800; }
+.veil .cell img { opacity: .09 !important; }
+
+/* cascade */
+.diagram { position: absolute; left: calc(var(--pad) + 40px); top: 50%; height: 88vh; transform: translateY(-50%);
+  clip-path: inset(0 0 100% 0); transition: clip-path 4.5s linear; }
+.diagram.on { clip-path: inset(0 0 0 0); }
+.claim { position: absolute; left: calc(var(--pad) + 40px + 88vh * 0.4066 + 7vw); top: 50%; transform: translateY(-50%); }
+.claim .steps { display: flex; flex-direction: column; gap: 1.3vh; margin-bottom: 7vh; }
+.claim .steps .tag { opacity: 0; transition: opacity .5s; align-self: flex-start; }
+.claim .steps .tag.on { opacity: 1; }
+.claim .line { font: 300 6vh/1.05 var(--sans); letter-spacing: -.02em; opacity: 0; transition: opacity 1.4s; }
+.claim .line.on { opacity: 1; }
+.claim .line i { font-style: normal; padding-left: 2.2em; }
+
+/* atlas rooms: fiction / voices */
+.rooms { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: 4vh; }
+.lane { position: relative; height: 30vh; overflow: hidden; }
+.lane .tag { position: absolute; left: calc(var(--pad) + 16px); top: 0; z-index: 3; }
+.belt { position: absolute; top: 3vh; bottom: 0; left: 0; display: flex; gap: 6px; will-change: transform; }
+.belt img { height: 100%; display: block; filter: grayscale(1) contrast(1.05); }
+.lane.voices .belt img { filter: grayscale(1); }
+
+/* next semester */
+.own { position: absolute; left: calc(var(--pad) + 14px); bottom: calc(var(--pad) + 8px); color: var(--ground);
+  font: 800 14vh/.84 var(--sans); letter-spacing: -.045em; opacity: 0; transition: opacity 1.4s; }
+.own.on { opacity: 1; }
+
+/* speaker notes: n */
+#notes { position: fixed; left: 50%; bottom: 46px; transform: translateX(-50%); width: min(820px, 86vw); z-index: 80;
+  background: rgba(11,11,11,.92); color: var(--ground); font: 15px/1.45 var(--sans); padding: 14px 18px; }

@@ -1,0 +1,88 @@
+/* Voices page: five public voices and the science they sit near. Uses the atlas label language (atlas.css). */
+#stage canvas#dots { position: absolute; left: 0; top: 0; pointer-events: none; z-index: 1; }
+
+/* a tile: one item. Base box 100 px, scaled by the render loop */
+#stage .vt { position: absolute; left: 0; top: 0; width: 100px; height: 100px; transform-origin: 0 0;
+  overflow: hidden; cursor: pointer; z-index: 2; background: #efeeea; transition: opacity .6s; }
+#stage .vt img { display: block; width: 100%; height: 100%; object-fit: cover; background: #000;
+  pointer-events: none; filter: grayscale(1); }
+#stage .vt .tx { position: absolute; inset: 0; padding: 4px 4px; color: #3a3a38; overflow: hidden;
+  font: 7.4px/1.12 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 0; word-break: break-all;
+  pointer-events: none; }
+#stage .vt.v1 .tx { color: #555552; }          /* encyclopedia */
+#stage .vt.v2 .tx { color: #111; font-size: 9.5px; line-height: 1.15; word-break: normal; }   /* statements: one claim */
+/* the colour the machine adds: strength of attachment to the nearest science topic */
+#stage .vt::after { content: ""; position: absolute; inset: 0; background: var(--accent); mix-blend-mode: multiply;
+  opacity: var(--g, 0); transition: opacity .9s; pointer-events: none; }
+#stage .vt.off { opacity: .1; }
+#stage .vt.sel { outline: 3px solid var(--ink); outline-offset: 2px; z-index: 6; }
+#stage .vt.sel.off { opacity: 1; }
+
+#stage .vlab { position: absolute; left: 0; top: 0; z-index: 8; pointer-events: none; transition: opacity .6s; }
+#stage .vlab.lbl { white-space: nowrap; }
+#stage .vnum { position: absolute; left: 0; top: 0; z-index: 8; pointer-events: none; font-size: 9px; color: var(--mute);
+  white-space: nowrap; transition: opacity .6s; line-height: 1; }
+#stage .vnum.lbl { color: var(--ground); font-size: 8px; padding: 2px 3px; }
+#stage .vsub { position: absolute; left: 0; top: 0; z-index: 8; pointer-events: none; font-size: 9px; color: var(--mute);
+  line-height: 1.25; transition: opacity .6s; }
+
+#vnote { position: fixed; left: 0; top: 0; z-index: 9; color: var(--mute); font-size: 10px; max-width: 70ch;
+  pointer-events: none; line-height: 1.35; }
+#vnote b { color: var(--ink); font-weight: 600; }
+
+/* echo card */
+#echo { position: fixed; right: 12px; bottom: 12px; width: min(360px, calc(100vw - 24px)); max-height: 58vh; overflow: auto;
+  background: var(--ground); border: 1px solid var(--line); padding: 10px 12px 12px; z-index: 30; }
+#echo .lede { font-size: 12px; line-height: 1.45; margin: 6px 0 8px; max-height: 9.5em; overflow: auto; }
+#echo h3 { font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--mute);
+  margin: 10px 0 4px; padding-top: 6px; border-top: 1px solid #d8d6cf; }
+#echo ol { margin: 0; padding: 0; list-style: none; }
+#echo li { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 6px; margin: 0 0 5px; }
+#echo li .c { font: 9px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; padding: 1px 3px; height: fit-content;
+  text-align: center; color: var(--ink); }
+#echo .note { color: var(--mute); display: block; }
+#echo .x { position: absolute; top: 4px; right: 8px; font-size: 16px; }
+#echo .more { text-decoration: underline; text-underline-offset: 2px; margin-top: 6px; }
+
+#ov .tx { font: 12px/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif; white-space: pre-wrap; }
+#ov ol { margin: 0; padding-left: 18px; }
+#ov li { margin-bottom: 4px; }
+#ov .echobtn { text-decoration: underline; text-underline-offset: 2px; margin-top: 10px; }
+
+@media (max-width: 700px) {
+  #echo { left: 12px; right: 12px; width: auto; bottom: 12px; max-height: 45vh; }
+  #vnote { font-size: 9px; }
+}
+#stage .vlab.lbl { overflow: hidden; text-overflow: ellipsis; }
+#stage .vsub { white-space: normal; overflow: hidden; }
+#stage .seltag { z-index: 9; max-width: 40vw; }
+
+/* the plume: chapter column on the right (wide screens) or a bottom sheet (narrow) */
+#plume { position: fixed; right: 12px; top: 12px; bottom: 12px; width: clamp(300px, 27vw, 400px); overflow: auto;
+  background: var(--ground); border-left: 1px solid var(--line); padding: 4px 4px 0 16px; z-index: 25; }
+#plume > .note { color: var(--mute); font-size: 10px; margin: 6px 0 14px; }
+#plume .chap { padding: 10px 0 16px; border-top: 1px solid #d8d6cf; opacity: .45; transition: opacity .6s; cursor: pointer; }
+#plume .chap.on { opacity: 1; }
+#plume h3 { font-size: 14px; font-weight: 600; margin: 8px 0 4px; }
+#plume .lede { font-size: 12px; line-height: 1.5; margin: 0 0 8px; }
+#plume .pic { display: block; width: 46%; margin: 6px 0 8px; filter: grayscale(1); }
+#plume .frames { display: grid; grid-template-columns: repeat(12, 1fr); gap: 1px; margin: 4px 0 3px; }
+#plume .frames img { display: block; width: 100%; aspect-ratio: 1; background: #000; }
+#plume .note { display: block; color: var(--mute); font-size: 10px; }
+#plume .edge { margin: 8px 0 0; padding-left: 8px; border-left: 2px solid var(--ink); font-size: 11px; line-height: 1.4; }
+#plume .mnote { margin: 8px 0 0; font: 10px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--accent);
+  color: var(--ink); padding: 4px 6px; }
+#stage .ctag2 { z-index: 9; max-width: 34vw; }
+@media (max-width: 899px) {
+  #plume { top: auto; left: 12px; width: auto; height: 42vh; border-left: 0; border-top: 1px solid var(--line); }
+}
+#stage.plume .vt.off { opacity: .26; }
+#stage.plume .vt.pl.off { opacity: .55; }
+#plume .dnote { margin: 8px 0 0; font: 10px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--ink);
+  border: 1px solid #c9c7bf; padding: 4px 6px; }
+#plume .gal { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 6px 0 10px; }
+#plume .gal figure { margin: 0; }
+#plume .gal figure.lg { grid-column: 1 / -1; }
+#plume .gal img { display: block; width: 100%; filter: grayscale(1); background: #efeeea; }
+#plume .gal figure.sm img { aspect-ratio: 1; object-fit: cover; }
+#plume .gal figcaption { font-size: 9px; line-height: 1.3; color: var(--mute); margin-top: 3px; }

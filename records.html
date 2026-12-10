@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Records — Atlas v0</title>
+<link rel="stylesheet" href="atlas.css?v=1209v">
+<script src="bundle.js"></script>
+<script src="tour.js?v=1209v"></script>
+</head>
+<body>
+<div id="stage" aria-label="Galileo SSI records"></div>
+<div id="hover" hidden></div>
+
+<nav id="panel" class="folded">
+  <div class="row head"><span>Atlas v0</span><button id="fold" aria-label="Collapse panel">+</button></div>
+  <div class="body">
+    <a class="page" href="index.html">Brief</a>
+    <a class="page current" href="records.html">Records</a>
+    <div class="sub" id="layouts">
+      <div class="grp" title="how the records were made">record</div>
+      <button data-layout="time">time</button>
+      <button data-layout="flyby">flyby</button>
+      <div class="grp" title="how a record becomes a named place">place</div>
+      <button data-layout="map">map</button>
+      <button data-layout="regions">regions</button>
+      <button data-layout="story">story</button>
+      <div class="grp" title="how a model reads the images: three tests">model</div>
+      <button data-layout="similarity">1 distance</button>
+      <button data-layout="scale">2 enlargement</button>
+      <button data-layout="words">3 circulation</button>
+      <button data-layout="read">4 description</button>
+    </div>
+    <a class="page" href="fiction.html">Fiction</a>
+    <a class="page" href="voices.html">Voices</a>
+    <a class="page" href="almost.html">Cascade</a>
+    <div id="follow" hidden><div class="label">follow</div>
+      <div class="row fol"><span id="folname"></span><button id="folx" aria-label="Stop following">×</button></div></div>
+    <button class="label typebtn" id="typebtn" aria-expanded="false">type · <span id="typecur">all</span></button>
+    <div class="sub" id="types" hidden></div>
+    <div class="row zoom"><span>zoom</span><button id="zout" aria-label="Zoom out">−</button><button id="zin" aria-label="Zoom in">+</button><button id="zfit" aria-label="Fit">fit</button></div>
+  </div>
+</nav>
+
+<div id="wordinfo" hidden></div>
+<div id="zoomview" hidden></div>
+
+<aside id="story" hidden aria-label="Europa's story"></aside>
+
+<div id="overlay" hidden><div class="box" role="dialog" aria-modal="true"><div id="ov"></div></div></div>
+
+<script src="read_data.js?v=1209v"></script>
+<script src="atlas.js?v=1209v"></script>
+</body>
+</html>

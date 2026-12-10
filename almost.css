@@ -1,0 +1,47 @@
+/* Almost seen — the atlas storyline. One row of halftone sheets on four levels; the camera moves along it.
+   Same language as the other pages (atlas.css): off-white ground, ink, one small sans, names = black labels,
+   notes = small grey text, acid green only for what the machine adds. */
+#track-wrap { position: fixed; inset: 0; overflow: hidden; }
+#track { position: absolute; left: 0; top: 0; transform-origin: 0 0; will-change: transform; }
+#flow { position: fixed; left: 0; top: 0; pointer-events: none; z-index: 5; }
+
+.st { position: absolute; top: 0; cursor: pointer; }
+.st .act { position: absolute; left: 0; top: -52px; font-size: 10px; white-space: nowrap; }
+.st .yr { position: absolute; left: 0; top: -24px; display: flex; gap: 8px; align-items: baseline; white-space: nowrap; }
+.st .sg { color: var(--mute); font-size: 10px; text-transform: lowercase; }
+.st .fr { position: relative; overflow: hidden; }
+.st .fr img { display: block; width: 100%; height: 100%; object-fit: cover; transition: opacity .9s; }
+.st.pending .fr img { opacity: 0; transition: none; }
+.st .mt { position: absolute; left: 8px; top: 8px; background: var(--accent); color: var(--ink);
+  font: 9px/1 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .05em; padding: 3px 5px; text-transform: uppercase; }
+
+.st .gapline { position: relative; border-top: 1px dashed #b9b7b0; margin-top: 0; }
+.st .gapline .pt { position: absolute; left: 50%; top: -4px; width: 7px; height: 7px; border-radius: 50%; background: var(--ink); }
+.st .gapline .gy { position: absolute; top: 8px; color: var(--mute); font-size: 10px; }
+.st .gapline .gy:nth-of-type(1) { left: 2%; } .st .gapline .gy:nth-of-type(2) { left: 19%; } .st .gapline .gy:nth-of-type(3) { left: 36%; }
+.st .gapline .gy:nth-of-type(4) { left: 61%; } .st .gapline .gy:nth-of-type(5) { left: 78%; } .st .gapline .gy:nth-of-type(6) { left: 94%; }
+
+.st .cap { position: absolute; left: 0; }
+.st .story { font-size: 13px; line-height: 1.5; margin: 0 0 8px; color: var(--ink); }
+.st .why { font-size: 13px; line-height: 1.5; margin: 0 0 10px; color: var(--ink); font-weight: 600; }
+.st .ev { display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline; margin: 0 0 5px; }
+.st .old { color: var(--mute); text-decoration: line-through; font: 9px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+  text-transform: uppercase; letter-spacing: .04em; }
+.st .line { color: var(--mute); font-size: 10px; line-height: 1.35; }
+
+.lvl { position: absolute; color: var(--mute); font-size: 10px; letter-spacing: .04em; }
+
+.st .fr, .st .cap, .st .yr, .st .act, .st .gapline { transition: opacity .9s; }
+.st:not(.on) .fr, .st:not(.on) .gapline { opacity: .35; }
+.st:not(.on) .cap { opacity: 0; }
+#track.overview .st .fr, #track.overview .st .gapline { opacity: 1; }
+#track.overview .st .cap { opacity: 0; }
+
+#head { position: fixed; left: 16px; top: 14px; z-index: 9; display: flex; gap: 10px; align-items: baseline; }
+#head .sub { color: var(--mute); font-size: 10px; line-height: 1.4; max-width: 640px; }
+#count { position: fixed; right: 16px; top: 14px; color: var(--mute); font-size: 10px; z-index: 9; }
+
+#ov .pic img { aspect-ratio: auto; filter: grayscale(1); }
+#ov .edge { margin: 8px 0 0; padding-left: 8px; border-left: 2px solid var(--ink); }
+#ov table { border-collapse: collapse; font: 10px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; }
+#ov td { padding: 0 10px 0 0; }

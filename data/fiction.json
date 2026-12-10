@@ -1,0 +1,774 @@
+{
+  "media": [
+    "Film & television",
+    "Games",
+    "Prose",
+    "Comics",
+    "Other"
+  ],
+  "items": [
+    {
+      "id": "fic:Q7572689",
+      "title": "Spacehounds of IPC",
+      "description": "1931 novel by Edward Elmer Smith",
+      "year": 1947,
+      "yearBasis": "wikidata P577",
+      "medium": "Prose",
+      "source": "https://en.wikipedia.org/w/index.php?title=Spacehounds_of_IPC&oldid=1384305408",
+      "passages": [
+        "The war has been going on for ages and a few underground cities on Callisto and Europa are all that remain of the losing human populations of the moons."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q7572689.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/9/9d/Spacehounds_of_ipc.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/9/9d/Spacehounds_of_ipc.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q3202872",
+      "title": "Empire of the Atom",
+      "description": "1957 novel by A.E. van Vogt",
+      "year": 1957,
+      "yearBasis": "wikidata P577",
+      "medium": "Prose",
+      "source": "https://en.wikipedia.org/w/index.php?title=Empire_of_the_Atom&oldid=1384307974",
+      "passages": [
+        "In spite of Clane’s warnings, the Linnan Empire is taken by surprise by an invasion of barbarians from Europa, the largest of Jupiter’s moons.",
+        "The Europan threat is vanquished, but now Clane has a new worry."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q3202872.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/5/5b/Empire_of_the_atom.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/5/5b/Empire_of_the_atom.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q1751752",
+      "title": "2010: Odyssey Two",
+      "description": "1982 science fiction novel by Arthur C. Clarke",
+      "year": 1982,
+      "yearBasis": "wikidata P577",
+      "medium": "Prose",
+      "source": "https://en.wikipedia.org/w/index.php?title=2010:_Odyssey_Two&oldid=1384221184",
+      "passages": [
+        "The Leonov crewmembers think the Chinese are on a one-way trip due to its speed, but Floyd surmises that due to the large water content of Europa they intend to land there and use the water content to refuel.",
+        "The Tsien's daring mission ends in failure, when it is destroyed by an indigenous lifeform on Europa.",
+        "He then returns to the Jupiter system to explore beneath the ice of Europa, where he finds aquatic lifeforms, and under the clouds of Jupiter, where he discovers gaseous life-forms."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q1751752.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/1/12/ArthurCClarke_2010OdysseyTwo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/1/12/ArthurCClarke_2010OdysseyTwo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q211784",
+      "title": "2010: The Year We Make Contact",
+      "description": "1984 film by Peter Hyams",
+      "year": 1984,
+      "yearBasis": "wikidata P577",
+      "medium": "Film & television",
+      "source": "https://en.wikipedia.org/w/index.php?title=2010:_The_Year_We_Make_Contact&oldid=1383817876",
+      "passages": [
+        "Arriving at Jupiter, Leonov detects chlorophyll on Jupiter's icy moon Europa.",
+        "Floyd suggests that this is a warning to stay away from Europa.",
+        "Under its infant sun, icy Europa transforms into a humid jungle, covered with life, and watched over by a monolith."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q211784.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/4/4a/2010-poster01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/4/4a/2010-poster01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q1928866",
+      "title": "Schismatrix",
+      "description": "1985 science fiction novel by Bruce Sterling",
+      "year": 1985,
+      "yearBasis": "wikidata P577",
+      "medium": "Prose",
+      "source": "https://en.wikipedia.org/w/index.php?title=Schismatrix&oldid=1384235652",
+      "passages": [
+        "While Wellspring seeks to terraform Mars, Lindsay attempts to create an abyssal ecology on Europa.",
+        "With his Lifesiders faction's research still in its infancy, Lindsay and Vera Constantine secretly break the Interdict and bring back samples of Earth's abyssal life, providing the breakthroughs that make the Europa project a success.",
+        "As the Lifesiders transform themselves into fish-like forms capable of survival in Europa's oceans, Lindsay visits the now-cured Philip Constantine."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q1928866.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/2/2e/Schismatrix%281stEd%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/2/2e/Schismatrix%281stEd%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q212718",
+      "title": "2061: Odyssey Three",
+      "description": "1987 novel by British writer Arthur C. Clarke",
+      "year": 1987,
+      "yearBasis": "wikidata P577",
+      "medium": "Prose",
+      "source": "https://en.wikipedia.org/w/index.php?title=2061:_Odyssey_Three&oldid=1384228561",
+      "passages": [
+        "It returns to one of the lead characters of the previous novels, Heywood Floyd, and his adventures from the 2061 return of Halley's Comet to Jupiter's moon Europa.",
+        "The new sun, dubbed \"Lucifer\", has transformed the moons of the former Jupiter: Io is a volcanic hellhole, Europa an ocean world shrouded by clouds, and Ganymede a temperate world that the human race is colonizing.",
+        "Humanity is wary of sending spacecraft close to Europa despite its fascinating mysteries, including the appearance of a large mountain, dubbed \"Mount Zeus\", on its surface."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q212718.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/2/2e/2061OdysseyThree.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/2/2e/2061OdysseyThree.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q7735778",
+      "title": "The Ganymede Club",
+      "description": "1995 novel by Charles Sheffield",
+      "year": 1995,
+      "yearBasis": "wikidata P577",
+      "medium": "Prose",
+      "source": "https://en.wikipedia.org/w/index.php?title=The_Ganymede_Club&oldid=1384266116",
+      "passages": [
+        "*2050 - Rapid development of Jovian moons Ganymede and Callisto, research station on Europa."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q7735778.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/e/eb/TheGanymedeClub.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/e/eb/TheGanymedeClub.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q2822035",
+      "title": "Absolute Zero (video game)",
+      "description": "1995 video game",
+      "year": 1996,
+      "yearBasis": "wikidata P577",
+      "medium": "Games",
+      "source": "https://en.wikipedia.org/w/index.php?title=Absolute_Zero_(video_game)&oldid=1358611811",
+      "passages": [
+        "Absolute Zero is set in the 24th century, on the frozen Jovian moon of Europa, where mankind has established a colony to extract water for fusion reactors."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q2822035.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/7/72/Absolute_Zero_Coverart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/7/72/Absolute_Zero_Coverart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q223784",
+      "title": "3001: The Final Odyssey",
+      "description": "1997 science fiction novel by British writer Arthur C. Clarke",
+      "year": 1997,
+      "yearBasis": "wikidata P577",
+      "medium": "Prose",
+      "source": "https://en.wikipedia.org/w/index.php?title=3001:_The_Final_Odyssey&oldid=1384228565",
+      "passages": [
+        "Poole integrates into the society of 3001, but is prompted by a friend to revisit Europa, a cradle of nascent life from which the monolith had banned humanity almost a millennium earlier.",
+        "On Europa he is greeted by the voice of David Bowman and computer HAL 9000, who have now become a single entity—Halman—residing as digitized lifeforms in the monolith's computational matrix.",
+        "Thirty years later, Poole is married, and a member of a small team responsible for monitoring Europa."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q223784.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/3/3a/3001TheFinalOdyssey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/3/3a/3001TheFinalOdyssey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q811025",
+      "title": "Battlezone (1998 video game)",
+      "description": "1998 video game",
+      "year": 1998,
+      "yearBasis": "wikidata P577",
+      "medium": "Games",
+      "source": "https://en.wikipedia.org/w/index.php?title=Battlezone_(1998_video_game)&oldid=1349389256",
+      "passages": [
+        "The Americans clear nearby Europa of CCA units to prevent early warning to those on Titan, but the main assault is annihilated, as the Soviets have begun to manufacture Fury vehicles."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q811025.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/7/75/Battlezone_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/7/75/Battlezone_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q2444051",
+      "title": "Put Your Head on My Shoulders",
+      "description": "7th episode of the 2nd season of Futurama",
+      "year": 2000,
+      "yearBasis": "wikidata P577",
+      "medium": "Film & television",
+      "source": "https://en.wikipedia.org/w/index.php?title=Put_Your_Head_on_My_Shoulders&oldid=1360981985",
+      "passages": [
+        "Amy invites Fry to go to Jupiter's moon Europa on a date.",
+        "They drive the hovercar Europa in awkward silence while Zoidberg noisily eats their picnic lunch in the backseat."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q2444051.webp",
+        "source": "https://tv.apple.com/us/episode/put-your-head-on-my-shoulders/umc.cmc.3ml0ff0hxyhi9f61706zpjnev",
+        "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/yvEjh2_GWqyesishdwD2zQ/1200x675.jpg",
+        "credit": "Episode still · Twentieth Century Fox Film Corporation via Apple TV",
+        "rights": "local-reference-only"
+      }
+    },
+    {
+      "id": "fic:Q126089374",
+      "title": "Sea of Dreams (novella)",
+      "description": "2002 science fiction novella by Liu Cixin",
+      "year": 2002,
+      "yearBasis": "wikidata P577",
+      "medium": "Prose",
+      "source": "https://en.wikipedia.org/w/index.php?title=Sea_of_Dreams_(novella)&oldid=1367210610",
+      "passages": [
+        "Humanity also begins a project spanning multiple generations to bring water from Jupiter and Saturn to Earth, even planning to pull Europa into orbit around Earth as a new moon."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q126089374.webp",
+        "source": "https://read.douban.com/ebook/659624203/",
+        "imageUrl": "https://pic.arkread.com/cover/ebook/f/659624203.1761293699.jpg!cover_default.jpg",
+        "credit": "2015 collection cover · Sichuan Science and Technology Press · supplied by Science Fiction World via Douban Read",
+        "rights": "local-reference-only"
+      }
+    },
+    {
+      "id": "fic:Q2725656",
+      "title": "Ilium (novel)",
+      "description": "2003 science fiction novel by Dan Simmons",
+      "year": 2003,
+      "yearBasis": "wikidata P577",
+      "medium": "Prose",
+      "source": "https://en.wikipedia.org/w/index.php?title=Ilium_(novel)&oldid=1384232065",
+      "passages": [
+        "The novel centers on three character groups: that of Hockenberry (a resurrected twentieth-century Homeric scholar whose duty is to compare the events of the Iliad to the reenacted events of the Trojan War), Greek and Trojan warriors, and Greek gods from the Iliad; Daeman, Harman, Ada, and other humans of an Earth thousands of years after the twentieth century; and the \"moravec\" robots (named for scientist and futurist Hans Moravec) Mahnmut the Europan and Orphu of Io, also thousands of years in the future, but originating in the Jovian system."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q2725656.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/5/5e/Dan_Simmons_Ilium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/5/5e/Dan_Simmons_Ilium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q2996091",
+      "title": "Nexus: The Jupiter Incident",
+      "description": "2004 video game",
+      "year": 2004,
+      "yearBasis": "wikidata P577",
+      "medium": "Games",
+      "source": "https://en.wikipedia.org/w/index.php?title=Nexus:_The_Jupiter_Incident&oldid=1354378560",
+      "passages": [
+        "Upon arrival at a pair of Spacetech-owned space stations in orbit around Europa, Cromwell is retasked with intercepting a Kissaki Syndicate (a rival corporation to Spacetech) freighter that had been tagged for inspection, and later responding to an SOS call issued by Kissaki-owned station, fighting other corporations' ships and the station's automated defences.",
+        "After a battle with a Syndicate fleet for the control of the Angelwing back at the Spacetech Europa stations, Cromwell is given command of the cruiser and ordered to investigate the secret Kissaki base."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q2996091.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/f/f3/Nexus_The_Jupiter_Incident_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/f/f3/Nexus_The_Jupiter_Incident_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q4234991",
+      "title": "Space Odyssey (TV series)",
+      "description": "2004 British TV series or programme",
+      "year": 2004,
+      "yearBasis": "wikidata P577",
+      "medium": "Film & television",
+      "source": "https://en.wikipedia.org/w/index.php?title=Space_Odyssey_(TV_series)&oldid=1357122015",
+      "passages": [
+        "Pegasus then encounters Europa, where they send a robotic probe to the surface to collect sub-surface ice samples."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q4234991.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/8/89/BBCspaceodyssey-cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/8/89/BBCspaceodyssey-cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q4411996",
+      "title": "Galactic North",
+      "description": "2006 short story collection by Alastair Reynolds",
+      "year": 2006,
+      "yearBasis": "wikidata P577",
+      "medium": "Prose",
+      "source": "https://en.wikipedia.org/w/index.php?title=Galactic_North&oldid=1384280160",
+      "passages": [
+        "This short story is set on the moon Europa, controlled by the Demarchists.",
+        "It portrays some of the events leading to the fall of Europa.",
+        "The Europan Demarchy controls Europa and Io; Gilgamesh Isis controls Ganymede and Callisto."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q4411996.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/c/ca/Galactic_North-Alastair_Reynolds.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/c/ca/Galactic_North-Alastair_Reynolds.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q7759106",
+      "title": "The Quiet War",
+      "description": "2008 novel by Paul J. McAuley",
+      "year": 2008,
+      "yearBasis": "wikidata P577",
+      "medium": "Prose",
+      "source": "https://en.wikipedia.org/w/index.php?title=The_Quiet_War&oldid=1384339001",
+      "passages": [
+        "(Wikipedia category: Novels set on Europa (moon))"
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q7759106.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/2/2b/The_Quiet_War_%28novel%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/2/2b/The_Quiet_War_%28novel%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q15987819",
+      "title": "Galileo's Dream",
+      "description": "2009 science fiction novel by Kim Stanley Robinson",
+      "year": 2009,
+      "yearBasis": "wikidata P577",
+      "medium": "Prose",
+      "source": "https://en.wikipedia.org/w/index.php?title=Galileo's_Dream&oldid=1384338141",
+      "passages": [
+        "Galileo is visited by Ganymede, a time traveler who transports him to 32nd century Europa.",
+        "Ganymede hopes that Galileo will aid his campaign to stop the Europans from entering the moon's subsurface ocean and communicating with the intelligent entity that inhabits it.",
+        "Ganymede injures the Europan intelligence, believing that contact with a vastly superior entity will throw humanity into existential despair."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q15987819.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/4/42/Galileo%27s_Dream_%28Kim_Stanely_Robinson_novel%29_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/4/42/Galileo%27s_Dream_%28Kim_Stanely_Robinson_novel%29_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q19363544",
+      "title": "Astronaut: The Last Push",
+      "description": "2012 American film",
+      "year": 2012,
+      "yearBasis": "wikidata P577",
+      "medium": "Film & television",
+      "source": "https://en.wikipedia.org/w/index.php?title=Astronaut:_The_Last_Push&oldid=1339857729",
+      "passages": [
+        "They are supposed to be in hibernation for 6 years until they reach Europa, taking a route around Venus, sling-shotting around Earth to gain speed to get to Europa.",
+        "He instead chooses to slingshot past Earth per the original mission, and go to Europa, stating \"Someone's supposed to go, Someone's supposed to see this\".",
+        "The film closes with him addressing Earth, as he ejects the hibernation capsule (along with Nathan) sending it to Earth, then reigniting the engines to take him to Europa."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q19363544.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/8/88/Astronaut-_The_Last_Push_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/8/88/Astronaut-_The_Last_Push_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q3060692",
+      "title": "Europa Report",
+      "description": "2013 US science fiction film directed by Sebastián Cordero",
+      "year": 2013,
+      "yearBasis": "wikidata P577",
+      "medium": "Film & television",
+      "source": "https://en.wikipedia.org/w/index.php?title=Europa_Report&oldid=1382564872",
+      "passages": [
+        "Europa Report is a 2013 American science fiction film directed by Sebastián Cordero and written by Philip Gelatt.",
+        "A found footage film, it recounts the fictional story of the first crewed mission to Europa, one of the four Galilean moons of Jupiter.",
+        "Despite a disastrous technical failure that causes the loss of all communications with Earth, and a series of further crises, the crew continues its mission to Europa and finds mounting evidence of life on the moon."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q3060692.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/2/23/Europa_Report_Official_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/2/23/Europa_Report_Official_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q16267665",
+      "title": "Take On Mars",
+      "description": "2017 video game",
+      "year": 2013,
+      "yearBasis": "wikidata P577",
+      "medium": "Games",
+      "source": "https://en.wikipedia.org/w/index.php?title=Take_On_Mars&oldid=1381496963",
+      "passages": [
+        "After the Europa update, 2 additional scenarios were added to the story, which mention Expedition 1.",
+        "At this point in the story, humanity has expanded out to Jupiter and are now exploring its moon Europa in search for potential subsurface life."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q16267665.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/3/31/Take_on_Mars_box_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/3/31/Take_on_Mars_box_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q23797173",
+      "title": "Wanderers (2014 film)",
+      "description": "2014 Swedish film",
+      "year": 2014,
+      "yearBasis": "wikidata P577",
+      "medium": "Film & television",
+      "source": "https://en.wikipedia.org/w/index.php?title=Wanderers_(2014_film)&oldid=1349391831",
+      "passages": [
+        "We also see adventurers walking across the surface ice on Jupiter's moon Europa, and who, in so doing, might also be walking above extraterrestrial microbes.",
+        "(Like Saturn's moon Enceladus, astrobiologists are very focused on the possibility that Europa could harbor life.) Another group of adventurers BASE jump off of a cliff on Miranda, the smallest gravitationally-rounded moon orbiting the planet Uranus."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q23797173.webp",
+        "source": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/28/Wanderers_%282014_short_film%29_title.jpg/330px-Wanderers_%282014_short_film%29_title.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/28/Wanderers_%282014_short_film%29_title.jpg/330px-Wanderers_%282014_short_film%29_title.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q20311908",
+      "title": "Armada (novel)",
+      "description": "2015 science fiction novel by Ernest Cline",
+      "year": 2015,
+      "yearBasis": "wikidata P577",
+      "medium": "Prose",
+      "source": "https://en.wikipedia.org/w/index.php?title=Armada_(novel)&oldid=1384413209",
+      "passages": [
+        "Zack learns that the EDA is real, that there are actually aliens from Europa (dubbed Sobrukai in the games) planning to invade the planet with ships as shown in the Armada game, and that the EDA had been using Armada to identify and train skilled soldiers to pilot drone ships to protect Earth from the Europans.",
+        "The EDA reveals that the Europans have planned a three-phase full-scale attack in less than eight hours.",
+        "In the first wave of attacks, the EDA moon base is attacked by Europan drones."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q20311908.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/2/29/Armada_novel_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/2/29/Armada_novel_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q26963091",
+      "title": "Event 0",
+      "description": "2016 first-person exploration video game",
+      "year": 2016,
+      "yearBasis": "wikidata P577",
+      "medium": "Games",
+      "source": "https://en.wikipedia.org/w/index.php?title=Event_0&oldid=1376091115",
+      "passages": [
+        "The game follows an astronaut en route to Europa, who, after their ship suffers a catastrophic failure, takes refuge in a dilapidated leisure ship, with the only remaining entity on board being the ship's AI, Kaizen-85.",
+        "The game takes place in this timeline's 2012, where the player's character is selected by International Transport Spacelines (ITS) to be part of a mission to Jupiter's moon Europa from Earth."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q26963091.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/f/f1/Event0_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/f/f1/Event0_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q26973017",
+      "title": "The Turing Test (video game)",
+      "description": "2016 video game",
+      "year": 2016,
+      "yearBasis": "wikidata P577",
+      "medium": "Games",
+      "source": "https://en.wikipedia.org/w/index.php?title=The_Turing_Test_(video_game)&oldid=1375510758",
+      "passages": [
+        "The player assumes the role of Ava Turing, an International Space Agency (ISA) engineer working at a research station located on Europa, one of Jupiter's moons.",
+        "In the far future, engineer Ava Turing is one of several members of a research team sent via the International Space Agency (ISA) to excavate Jupiter's moon Europa.",
+        "She sets out in a lander and enters the base on Europa."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q26973017.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/a/a3/Turing_test_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/a/a3/Turing_test_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q29045915",
+      "title": "Destiny 2",
+      "description": "2017 video game by Bungie",
+      "year": 2017,
+      "yearBasis": "wikidata P577",
+      "medium": "Games",
+      "source": "https://en.wikipedia.org/w/index.php?title=Destiny_2&oldid=1383488224",
+      "passages": [
+        "The Guardians defeat Savathûn's forces, giving the Darkness the opportunity to alert them to a new power awaiting them on Europa.",
+        "On Europa, the Guardians accept the power of Stasis from the Darkness to defeat a new Fallen House that also learned to use Stasis.",
+        "The expansion introduces a new location, Jupiter's icy moon Europa, reintroduces Earth's Cosmodrome area from the original Destiny, which primarily served as the starting location for new players, and moved some older locations into the DCV, including Io, Mars, Mercury, Titan, and the Leviathan, which Bungie described as helping to better manage current content in the game in anticipation of future updates."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q29045915.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/0/05/Destiny_2_%28artwork%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/0/05/Destiny_2_%28artwork%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q65040619",
+      "title": "Barotrauma (video game)",
+      "description": "2023 video game",
+      "year": 2019,
+      "yearBasis": "wikidata P577",
+      "medium": "Games",
+      "source": "https://en.wikipedia.org/w/index.php?title=Barotrauma_(video_game)&oldid=1381495383",
+      "passages": [
+        "Barotrauma is a side scrolling game that takes place in the distant future, on a submarine traversing the inhospitable oceans of Europa, one of Jupiter's moons.",
+        "Barotrauma largely takes place inside submarines submerged beneath Europa's ocean.",
+        "The game contains 4 factions in total, with 2 of the factions, the Europa Coalition and the Jovian Separatists, being major factions, and the 2 others, the Children of the Honkmother and the Church of the Husk, being minor."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q65040619.webp",
+        "source": "https://store.steampowered.com/app/602960/Barotrauma/",
+        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/602960/capsule_616x353.jpg?t=1794234112",
+        "credit": "Official Steam key art · Daedalic Entertainment",
+        "rights": "local-reference-only"
+      }
+    },
+    {
+      "id": "fic:Q65040618",
+      "title": "Destiny 2: Shadowkeep",
+      "description": "2019 expansion of Destiny 2",
+      "year": 2019,
+      "yearBasis": "wikidata P577",
+      "medium": "Games",
+      "source": "https://en.wikipedia.org/w/index.php?title=Destiny_2:_Shadowkeep&oldid=1364762183",
+      "passages": [
+        "The Darkness, through Ghost, once again taunts the Guardian, declaring that an \"ancient power\" is awaiting them on Jupiter's moon Europa."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q65040618.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/3/3b/Destiny_2_Shadowkeep_key_art.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/3/3b/Destiny_2_Shadowkeep_key_art.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q85781630",
+      "title": "Little Fear of Lightning",
+      "description": "Episode of Watchmen",
+      "year": 2019,
+      "yearBasis": "wikidata P577",
+      "medium": "Film & television",
+      "source": "https://en.wikipedia.org/w/index.php?title=Little_Fear_of_Lightning&oldid=1360915040",
+      "passages": [
+        "He emerges on Jupiter's Europa, surrounded by corpses of numerous Phillips and Crookshanks clones.",
+        "Consequently, they selected Europa as the setting for Veidt's prison."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q85781630.webp",
+        "source": "https://tv.apple.com/gb/episode/little-fear-of-lightning/umc.cmc.t4sezewczdstn7fxklivy2y0",
+        "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/IfKTl0dsTprJulkeMkoPEg/1200x675.jpg",
+        "credit": "Episode still · HBO / Warner Bros. Entertainment via Apple TV",
+        "rights": "local-reference-only"
+      }
+    },
+    {
+      "id": "fic:Q56153643",
+      "title": "Watchmen (TV series)",
+      "description": "2019 American superhero drama television series",
+      "year": 2019,
+      "yearBasis": "Wikipedia short description",
+      "medium": "Film & television",
+      "source": "https://en.wikipedia.org/w/index.php?title=Watchmen_(TV_series)&oldid=1383610966",
+      "passages": [
+        "He is now living as an aristocratic lord of a country manor that is revealed to be on Europa."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q56153643.webp",
+        "source": "https://tv.apple.com/gb/show/watchmen/umc.cmc.4i6rlj629sgiel4bw9ta7oyxt",
+        "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/70/17/ad/7017ad54-9bac-de86-a722-2b4978c5e3c8/pr_source.lsr/1200x675.jpg",
+        "credit": "Series key art · HBO / Warner Bros. Entertainment via Apple TV",
+        "rights": "local-reference-only"
+      }
+    },
+    {
+      "id": "fic:Q97930215",
+      "title": "Destiny 2: Beyond Light",
+      "description": "2020 expansion of Destiny 2",
+      "year": 2020,
+      "yearBasis": "wikidata P577",
+      "medium": "Games",
+      "source": "https://en.wikipedia.org/w/index.php?title=Destiny_2:_Beyond_Light&oldid=1364782298",
+      "passages": [
+        "Players travel to Jupiter's icy moon Europa to confront the Fallen Kell Eramis, who plans to use the power of the Darkness to save her people and take revenge on the Traveler back on Earth, as she and many Fallen believe that the Traveler had abandoned them before the Golden Age of humanity.",
+        "The expansion saw the return of the Exo Stranger from the original Destinys (2014) campaign, as well as Variks from the original game's House of Wolves (2015) expansion, both of which guide the Guardian on Europa.",
+        "A wholly new destination, Jupiter's moon Europa, was added to the game as well as a subset of Earth's Cosmodrome, previously featured in the first Destiny, along with some of the Destiny Cosmodrome activities reworked for Destiny 2, as well as the addition of two Lost Sectors in areas not previously accessible in the original game."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q97930215.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/b/be/Destiny_2_Beyond_Light_cover.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/b/be/Destiny_2_Beyond_Light_cover.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q104172915",
+      "title": "The Callisto Protocol",
+      "description": "2022 video game",
+      "year": 2022,
+      "yearBasis": "wikidata P577",
+      "medium": "Games",
+      "source": "https://en.wikipedia.org/w/index.php?title=The_Callisto_Protocol&oldid=1384350465",
+      "passages": [
+        "The two decide to retire after ferrying one last shipment between Europa and the UJC-operated Black Iron Prison on Callisto.",
+        "Shortly after leaving Black Iron in their ship, the Charon, they are boarded by the Outer Way, a terrorist group purportedly responsible for a massive biological attack on Europa, and the ship crash-lands back on Callisto.",
+        "When Jacob inquires about the Europa outbreak, Mahler admits that a diluted version of the infection was released; the incident inspired Cole to initiate the Callisto Protocol, causing an outbreak in Black Iron by releasing Mahler's test subjects to create the Alpha."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q104172915.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/8/8f/The_Callisto_Protocol_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/8/8f/The_Callisto_Protocol_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q127162192",
+      "title": "Light Bringer (novel)",
+      "description": "2023 science fiction novel by Pierce Brown",
+      "year": 2023,
+      "yearBasis": "wikidata P577",
+      "medium": "Prose",
+      "source": "https://en.wikipedia.org/w/index.php?title=Light_Bringer_(novel)&oldid=1384498193",
+      "passages": [
+        "Fá razes Io and enslaves its inhabitants, bombs Callisto, then invades Europa.",
+        "Darrow's group enters the Daughters' base below the oceans of Europa where Athena puts Darrow and Diomedes on trial for Darrow's betrayal of the Rim's Sons of Ares to Romulus and for Diomedes' failure to protect the lowColors of Rim society."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q127162192.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/3/3d/Light_Bringer-Pierce_Brown%282023%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/3/3d/Light_Bringer-Pierce_Brown%282023%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q4956014",
+      "title": "Brake (Anderson)",
+      "description": "Short story by Poul Anderson",
+      "year": null,
+      "yearBasis": "",
+      "medium": "Prose",
+      "source": "https://en.wikipedia.org/w/index.php?title=Brake_(Anderson)&oldid=1364306205",
+      "passages": [
+        "The newest of humanity's outposts are the terraformed Jovian moons Ganymede and Callisto, and Europa is due to be.",
+        "\"The Thunderbolt\" sets out with a cargo of terraforming equipment for Europa."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q4956014.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/1/17/BrakeAnderson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/1/17/BrakeAnderson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q7075926",
+      "title": "Ocean (comics)",
+      "description": "",
+      "year": null,
+      "yearBasis": "",
+      "medium": "Comics",
+      "source": "https://en.wikipedia.org/w/index.php?title=Ocean_(comics)&oldid=1204967436",
+      "passages": [
+        "Set in an era \"one hundred years from now\", Ocean is a science fiction story that tells the tale of Nathan Kane, a United Nations special weapons inspector, and his mission to Cold Harbor, a UN research station in orbit around Europa.",
+        "As a result, they put themselves and their technology in suspended animation deep within Europa's ocean.",
+        "However, thanks to the unscrupulous acts of the insane manager of a weapons testing facility also in orbit around Europa, owned by an interplanetary corporation named Doors, the race starts to wake up, putting the Earth itself at risk from the resurgence of the extremely powerful and violent precursor race, and Nathan and the Harbor scientists are practically the only ones that can stop them."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q7075926.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/en/b/bb/Warren_Elliis_Ocean_1_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/en/b/bb/Warren_Elliis_Ocean_1_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "credit": "",
+        "rights": "non-free"
+      }
+    },
+    {
+      "id": "fic:Q7305757",
+      "title": "Redemption Cairn",
+      "description": "Short story by Stanley G. Weinbaum",
+      "year": null,
+      "yearBasis": "",
+      "medium": "Prose",
+      "source": "https://en.wikipedia.org/w/index.php?title=Redemption_Cairn&oldid=1362574196",
+      "passages": [
+        "\"Redemption Cairn\" is the only Weinbaum story set on Europa.",
+        "In September 2111, he is about to be evicted from a flophouse when he is recruited by his old friend Captain Harris Henshaw to co-pilot an expedition to Europa.",
+        "Sands has proof of Avery's poor piloting ability during the landing on Europa, when he is forced to take over to prevent her from crashing the Minos."
+      ],
+      "review": "Provisional selection",
+      "artwork": {
+        "path": "img/fiction/Q7305757.webp",
+        "source": "https://archive.org/details/Astounding_v17n01_1936-03/page/42/mode/2up",
+        "imageUrl": "https://archive.org/download/Astounding_v17n01_1936-03/page/42",
+        "credit": "Original story illustration by M. Marchioni · Astounding Stories, March 1936, p. 42 · Internet Archive scan",
+        "rights": "local-reference-only"
+      }
+    }
+  ]
+}

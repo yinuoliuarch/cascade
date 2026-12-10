@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cascade — Atlas v0</title>
+<link rel="stylesheet" href="atlas.css?v=1209v">
+<script src="bundle.js"></script>
+<script src="tour.js?v=1209v"></script>
+<link rel="stylesheet" href="almost.css?v=4">
+</head>
+<body>
+<div id="track-wrap" aria-label="Cascade: a sequence of images, 1610 to 2023"><div id="track"></div></div>
+<canvas id="flow" aria-hidden="true"></canvas>
+<div id="head"><span class="lbl">Cascade</span><span class="sub">how a few points of light became a place we want to go<br>Each picture sits on a level: record, reading, retelling, wish. The dots that move between pictures are an image, not data. Green shows what a computer program sees in each picture.</span></div>
+<div id="count" aria-live="polite"></div>
+
+<nav id="panel" class="folded">
+  <div class="row head"><span>Atlas v0</span><button id="fold" aria-label="Collapse panel">+</button></div>
+  <div class="body">
+    <a class="page" href="index.html">Brief</a>
+    <a class="page" href="records.html">Records</a>
+    <a class="page" href="fiction.html">Fiction</a>
+    <a class="page" href="voices.html">Voices</a>
+    <a class="page current" href="almost.html" aria-current="page">Cascade</a>
+    <div class="sub">
+      <button id="prev">← earlier</button>
+      <button id="next">later →</button>
+      <button id="all">all</button>
+    </div>
+  </div>
+</nav>
+
+<div id="overlay" hidden><div class="box" role="dialog" aria-modal="true"><div id="ov"></div></div></div>
+<script src="almost.js?v=8"></script>
+</body>
+</html>

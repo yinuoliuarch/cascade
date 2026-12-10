@@ -1,0 +1,11 @@
+/* presentation pages added to the Atlas (Dec 2026): same ground, labels and accent as atlas.css */
+:root { --ground: #fcfcfa; --ink: #111; --mute: #8a8a86; --accent: #b8ff2e; --rule: #d8d6cf; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--ground); color: var(--ink); overflow: hidden;
+  font: 11px/1.45 "Helvetica Neue", Helvetica, Arial, sans-serif; }
+.lbl { display: inline-block; background: var(--ink); color: var(--ground); font: 9px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: .04em; text-transform: uppercase; padding: 3px 5px; white-space: nowrap; }
+.lbl.acc { background: var(--accent); color: var(--ink); }
+.note { color: var(--mute); font-size: 10px; white-space: nowrap; }
+.fade { opacity: 0; transition: opacity 1s; } .fade.on { opacity: 1; }
+#hover { position: fixed; pointer-events: none; z-index: 50; }

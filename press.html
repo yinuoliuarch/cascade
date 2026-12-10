@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Published — Atlas</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="deck.css"><script src="bundle.js"></script><script src="tour.js?v=1209v"></script>
+<style>
+  .grid { position: absolute; display: grid; gap: 2px; }
+  .cell { position: relative; background: #000; overflow: hidden; transition: background 1.4s; }
+  .cell img { width: 100%; height: 100%; display: block; transition: opacity 1.4s, filter 1.4s; }
+  .cell.void { background: repeating-linear-gradient(135deg, var(--ink) 0 1px, transparent 1px 4px); opacity: .5; }
+  .dim .cell { background: var(--ground); outline: 1px solid var(--rule); outline-offset: -1px; }
+  .dim .cell img { opacity: .06; }
+  .dim .cell.void { opacity: .08; }
+  .dim .cell.pub img { opacity: 1; }
+  .cell.pub::after { content: ""; position: absolute; inset: 0; box-shadow: inset 0 0 0 2px var(--accent); opacity: 0; transition: opacity .6s; }
+  .dim .cell.pub::after { opacity: 1; }
+  .big { position: fixed; left: 4vw; bottom: 5vh; font: 800 16vh/.8 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: -.04em; }
+  .big small { font-size: .3em; letter-spacing: -.01em; margin-left: .08em; }
+  .tagrow { position: fixed; left: 4vw; top: 4vh; display: flex; gap: 6px; }
+</style></head>
+<body>
+<div class="tagrow"><span class="lbl">Galileo SSI, Europa</span><span class="lbl acc fade" id="t2">NASA press</span></div>
+<div class="big fade" id="big"></div>
+<script>
+fetch("data/press_grid.json").then(r => r.json()).then(D => {
+  const pad = 60, X0 = innerWidth * .34, W = innerWidth - X0 - pad, H = innerHeight - pad * 2, n = D.cells.length;
+  let best = { c: 1, s: 0 };
+  for (let c = 1; c <= n; c++) { const r = Math.ceil(n / c), s = Math.floor(Math.min((W - 2 * (c - 1)) / c, (H - 2 * (r - 1)) / r)); if (s > best.s) best = { c, r, s }; }
+  const g = document.createElement("div"); g.className = "grid"; document.body.appendChild(g);
+  g.style.gridTemplateColumns = `repeat(${best.c}, ${best.s}px)`; g.style.gridAutoRows = best.s + "px";
+  g.style.left = X0 + (W - (best.c * best.s + (best.c - 1) * 2)) / 2 + "px";
+  g.style.top = (innerHeight - (best.r * best.s + (best.r - 1) * 2)) / 2 + "px";
+  let pub = 0;
+  D.cells.forEach(([k, , p]) => { const c = document.createElement("div"); c.className = "cell" + (k ? "" : " void") + (p ? " pub" : "");
+    if (k) { const i = document.createElement("img"); i.src = `img/ssi/160/${k}.jpg`; i.alt = ""; c.appendChild(i); }
+    if (p) pub++; g.appendChild(c); });
+  document.getElementById("big").innerHTML = `${pub}<small>/ ${n}</small>`;
+  setTimeout(() => { document.body.classList.add("dim"); document.getElementById("t2").classList.add("on"); }, 1400);
+  setTimeout(() => document.getElementById("big").classList.add("on"), 2600);
+});
+</script>
+</body></html>

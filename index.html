@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brief — Atlas v0</title>
+<link rel="stylesheet" href="atlas.css?v=1209v">
+<script src="bundle.js"></script>
+<script src="tour.js?v=1209v"></script>
+<style>
+  /* The brief: Yinuo's text over Europa as the myth shows her. Asymmetric: the words sit left, the engraving lies
+     to the right, printed as a faint halftone (the dots of the Cascade page), part of it running off the edge. */
+  html, body { overflow: auto; }
+  #brief { position: relative; min-height: 100vh; overflow: hidden; }
+  #brief .myth { position: absolute; right: -8vw; top: 54%; width: min(62vw, 1100px); margin: 0; transform: translateY(-50%);
+    pointer-events: none; z-index: 0; }
+  #brief .myth img { display: block; width: 100%; height: auto; opacity: .3; }
+  #brief .myth figcaption { position: absolute; right: calc(8vw + 16px); bottom: -26px; max-width: 30em; text-align: right;
+    font-size: 9px; line-height: 1.35; color: var(--mute); }
+  #brief article { position: relative; z-index: 1; width: min(640px, 50vw); margin-left: 8vw; padding: 15vh 0 200px; }
+  #brief .lbl { display: inline-block; margin-bottom: 26px; font-size: 10px; }
+  #brief p { font-size: 16px; line-height: 1.62; margin: 0 0 1.1em; color: var(--ink); }
+  #brief .next { display: inline-block; margin-top: 14px; font-size: 11px; color: var(--mute); text-decoration: none; }
+  #brief .next:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 2px; }
+  @media (max-width: 900px) {
+    #brief .myth { width: 120vw; right: -40vw; }
+    #brief .myth figcaption { display: none; }
+    #brief article { width: auto; margin: 0; padding: 12vh 24px 220px; }   /* keep the last link clear of the floating panel */
+    #brief p { font-size: 14.5px; }
+  }
+</style>
+</head>
+<body>
+<main id="brief">
+    <figure class="myth">
+      <img aria-hidden="true" src="img/myth/brief_halftone.png?v=2" alt="Europa carried across the sea by Zeus as a bull; engraving, workshop of Hendrick Goltzius, 1615">
+      <figcaption>Europa carried across the sea by Zeus as a bull. Workshop of Hendrick Goltzius / Franco Estius, 1615 (Rijksdienst voor het Cultureel Erfgoed NK1372-A) · public domain</figcaption>
+    </figure>
+  <article>
+    <span class="lbl">Cascade</span>
+    <p>Europa’s fractured ice and evidence of a hidden ocean hold together the longing to encounter life beyond Earth and the longing to imagine ourselves arriving there. Cascade asks how these longings have shaped four centuries of attention to a world that has become increasingly familiar while remaining physically out of reach.</p>
+    <p>The project follows Europa through a sequence of translations across mythological names, instrument records, and public accounts. How does each return make the world more legible? One method brings the language that has gathered around Europa back to Galileo’s images, asking which patterns in the archive come into focus through different ways of describing the moon. An image–text model compares phrases from historical observations, scientific papers, NASA captions, and fiction with views ranging from distant discs to close-ups of ridges and fractures. The project looks for associations that recur across the archive and tests how they shift when the same image is cropped and the provided caption is changed.</p>
+    <p>In the next phase, explicit mapping rules carry selected relationships into sound and moving image, composing a cascade in which each translation brings Europa closer in imagination, and the possibility of life draws us back to the records. The work treats its own choices of words, features, and mappings as part of the attention it studies.</p>
+    <a class="next" href="records.html">Records →</a>
+  </article>
+</main>
+
+<nav id="panel" class="folded">
+  <div class="row head"><span>Atlas v0</span><button id="fold" aria-label="Collapse panel">+</button></div>
+  <div class="body">
+    <a class="page current" href="index.html" aria-current="page">Brief</a>
+    <a class="page" href="records.html">Records</a>
+    <a class="page" href="fiction.html">Fiction</a>
+    <a class="page" href="voices.html">Voices</a>
+    <a class="page" href="almost.html">Cascade</a>
+  </div>
+</nav>
+<script>
+  document.getElementById("fold").onclick = () => {
+    const p = document.getElementById("panel"), f = p.classList.toggle("folded");
+    document.getElementById("fold").textContent = f ? "+" : "–";
+  };
+</script>
+</body>
+</html>

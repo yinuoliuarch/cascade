@@ -1,0 +1,981 @@
+{
+"meta": {
+"pool": 627,
+"voices": [
+"history",
+"science",
+"press",
+"imagination"
+],
+"model": "openai/clip-vit-base-patch32",
+"sheet": [
+800,
+1000
+],
+"cells": 64,
+"e12": "E12_12E0043",
+"stages": [
+"record",
+"reading",
+"retelling",
+"wish"
+],
+"built": "2026-11-11T13:27:50"
+},
+"steps": [
+{
+"step": 0,
+"act": "Prologue · An invitation",
+"year": "2024",
+"stage": "wish",
+"kind": "image",
+"carry": null,
+"old": "",
+"new": "discover life under the ice",
+"story": "Europa is a small icy moon of Jupiter. No one has ever been there. This is a real NASA travel poster for it. The words say: 'Discover life under the ice.'",
+"why": "Nobody has seen life there, or even the ocean. The poster still makes you want to go. How did that happen?",
+"line": "NASA / JPL-Caltech, Europa travel poster (NASA Science page, 30 May 2024)",
+"src": "img/almost/0.png?v=202611111327",
+"orig": "img/almost/orig/0.jpg",
+"text": "Europa Travel Poster: future explorers living and working in the ocean beneath Europa's icy crust (NASA/JPL). On the poster: 'Discover life under the ice' · 'All ocean views!!!' · 'On Earth, wherever we find water, we find life.'",
+"credit": "Courtesy NASA/JPL-Caltech · usable for any purpose; no endorsement implied",
+"source": "https://science.nasa.gov/resource/europa-travel-poster/",
+"machine": {
+"voice": "science",
+"z": -1.36,
+"all": {
+"history": -1.43,
+"science": -1.36,
+"press": -1.69,
+"imagination": -1.65
+},
+"stable": 3,
+"of": 5,
+"clear": false,
+"top": [
+{
+"phrase": "great globe",
+"voice": "history",
+"z": -0.5,
+"stable": 5
+},
+{
+"phrase": "another world",
+"voice": "imagination",
+"z": -0.8,
+"stable": 0
+},
+{
+"phrase": "luminous points",
+"voice": "history",
+"z": -1.1,
+"stable": 0
+}
+]
+},
+"edges": []
+},
+{
+"step": 1,
+"act": "A few points of light",
+"year": "1610",
+"stage": "record",
+"kind": "image",
+"carry": null,
+"old": "",
+"new": "three nearby stars",
+"story": "In January 1610 Galileo looked at Jupiter through his new telescope. He saw three small points of light next to it and drew them.",
+"why": "This drawing is where Europa's story starts. It is just a few dots.",
+"line": "Galileo, Sidereus nuncius, 1610 — the first night, 7 January",
+"src": "img/almost/1.png?v=202611111327",
+"orig": "img/almost/orig/1.jpg",
+"text": "Galileo, Sidereus nuncius (Venice 1610): Jupiter and three stars, 7 Jan 1610",
+"credit": "Courtesy of The Linda Hall: Science Library & Arboretum · public domain; image CC BY 4.0",
+"source": "https://www.lindahall.org/about/news/scientist-of-the-day/galileo-galilei-2/",
+"machine": {
+"voice": "history",
+"z": 0.96,
+"all": {
+"history": 0.96,
+"science": 0.03,
+"press": -0.61,
+"imagination": -0.42
+},
+"stable": 5,
+"of": 5,
+"clear": true,
+"top": [
+{
+"phrase": "luminous points",
+"voice": "history",
+"z": 1.72,
+"stable": 5
+},
+{
+"phrase": "faint stars",
+"voice": "history",
+"z": 1.3,
+"stable": 0
+},
+{
+"phrase": "reddish star",
+"voice": "imagination",
+"z": 1.13,
+"stable": 0
+}
+]
+},
+"edges": []
+},
+{
+"step": 2,
+"act": "A few points of light",
+"year": "1610",
+"stage": "reading",
+"kind": "image",
+"carry": null,
+"old": "",
+"new": "night by night",
+"story": "He kept looking, night after night. The dots moved around. After many nights he decided they were moons going around Jupiter.",
+"why": "No one saw a moon. People saw dots move, and kept watching.",
+"line": "Sidereus nuncius — 12 to 17 January 1610, one drawing per night",
+"src": "img/almost/2.png?v=202611111327",
+"orig": "img/almost/orig/2.jpg",
+"text": "Galileo, Sidereus nuncius (1610): page opening, 12–17 Jan 1610",
+"credit": "Courtesy of The Linda Hall: Science Library & Arboretum · public domain; image CC BY 4.0",
+"source": "https://www.lindahall.org/about/news/scientist-of-the-day/galileo-galilei-2/",
+"machine": {
+"voice": "science",
+"z": -0.37,
+"all": {
+"history": -0.65,
+"science": -0.37,
+"press": -1.22,
+"imagination": -1.27
+},
+"stable": 5,
+"of": 5,
+"clear": false,
+"top": [
+{
+"phrase": "faint stars",
+"voice": "history",
+"z": 0.0,
+"stable": 1
+},
+{
+"phrase": "native creatures",
+"voice": "imagination",
+"z": -0.04,
+"stable": 1
+},
+{
+"phrase": "ice grains",
+"voice": "science",
+"z": -0.05,
+"stable": 1
+}
+]
+},
+"edges": []
+},
+{
+"step": 3,
+"act": "A few points of light",
+"year": "1614",
+"stage": "retelling",
+"kind": "image",
+"carry": null,
+"old": "",
+"new": "inventum proprium est",
+"story": "In 1614 Simon Marius said he had found the moons himself. He gave them the names we still use. One of them he called Europa, after a woman in a Greek myth.",
+"why": "Now the dot had a name. A name makes people curious.",
+"line": "Simon Marius, Mundus Iovialis, 1614 — the four moons drawn on circles round Jupiter",
+"src": "img/almost/3.png?v=202611111327",
+"orig": "img/almost/orig/3.jpg",
+"text": "Marius, Mundus Iovialis (1614): portrait with Jupiter's four moons on orbits and 'perspicillum' (Houghton Library)",
+"credit": "Houghton Library, Harvard University · public domain",
+"source": "https://mps.lib.harvard.edu/iiif/2/URN-3:FHCL.HOUGH:4031597",
+"machine": {
+"voice": "history",
+"z": -0.43,
+"all": {
+"history": -0.43,
+"science": -0.56,
+"press": -1.0,
+"imagination": -1.33
+},
+"stable": 4,
+"of": 5,
+"clear": false,
+"top": [
+{
+"phrase": "great globe",
+"voice": "history",
+"z": 2.08,
+"stable": 5
+},
+{
+"phrase": "ice grains",
+"voice": "science",
+"z": -0.22,
+"stable": 0
+},
+{
+"phrase": "ice shell",
+"voice": "science",
+"z": -0.34,
+"stable": 0
+}
+]
+},
+"edges": []
+},
+{
+"step": 4,
+"act": "Between looks",
+"year": "1614–1931",
+"stage": "",
+"kind": "gap",
+"carry": null,
+"old": "",
+"new": "",
+"story": "For about 300 years, telescopes showed Europa only as a tiny point of light.",
+"why": "",
+"line": "",
+"src": null,
+"orig": null,
+"text": "",
+"credit": "",
+"source": "",
+"machine": null,
+"edges": []
+},
+{
+"step": 5,
+"act": "Between looks",
+"year": "1931",
+"stage": "wish",
+"kind": "image",
+"carry": null,
+"old": "",
+"new": "underground cities on Callisto and Europa",
+"story": "People wrote stories about it anyway. In this 1931 novel, the last humans live in underground cities on Callisto and Europa.",
+"why": "When people cannot see a place, they make it up.",
+"line": "Edward E. Smith, Spacehounds of IPC, 1931 — cover image from its Wikipedia article (non-free, local viewing only)",
+"src": "img/almost/5.png?v=202611111327",
+"orig": "img/almost/orig/5.jpg",
+"text": "Spacehounds of IPC. 1931 novel by Edward Elmer Smith. The war has been going on for ages and a few underground cities on Callisto and Europa are all that remain of the losing human populations of the moons.",
+"credit": "Cover as shown in the work's Wikipedia article · non-free, local viewing only",
+"source": "https://en.wikipedia.org/wiki/Spacehounds_of_IPC",
+"machine": {
+"voice": "history",
+"z": 0.34,
+"all": {
+"history": 0.34,
+"science": 0.05,
+"press": -0.6,
+"imagination": -0.17
+},
+"stable": 5,
+"of": 5,
+"clear": false,
+"top": [
+{
+"phrase": "luminous points",
+"voice": "history",
+"z": 1.03,
+"stable": 4
+},
+{
+"phrase": "hydrated salts",
+"voice": "science",
+"z": 0.85,
+"stable": 1
+},
+{
+"phrase": "faint stars",
+"voice": "history",
+"z": 0.68,
+"stable": 0
+}
+]
+},
+"edges": []
+},
+{
+"step": 6,
+"act": "Between looks",
+"year": "1973",
+"stage": "record",
+"kind": "image",
+"carry": null,
+"old": "",
+"new": "half moon",
+"story": "In December 1973 the spacecraft Pioneer 10 flew past Jupiter. It took the first picture of Europa from space: a blurry half circle with a typed label.",
+"why": "For the first time someone went there to look. The picture was still blurry.",
+"line": "NASA Ames / University of Arizona, Pioneer 10, 3 December 1973 (image A73-9278)",
+"src": "img/almost/6.png?v=202611111327",
+"orig": "img/almost/orig/6.jpg",
+"text": "First image of Europa from a spacecraft: Pioneer 10, December 1973 flyby; bright and dark regions visible (NASA image AC73-9278). Typed on the image: 'NASA ARC Pioneer 10 Univ Ariz · Range: 354250 km · Half moon · Data received: 3 Dec 19:36'",
+"credit": "NASA · public domain",
+"source": "https://science.nasa.gov/image-detail/photograph-by-pioneer-jupiter",
+"machine": {
+"voice": "history",
+"z": 0.84,
+"all": {
+"history": 0.84,
+"science": 0.23,
+"press": 0.17,
+"imagination": 0.63
+},
+"stable": 4,
+"of": 5,
+"clear": true,
+"top": [
+{
+"phrase": "reddish star",
+"voice": "imagination",
+"z": 1.52,
+"stable": 5
+},
+{
+"phrase": "great globe",
+"voice": "history",
+"z": 1.29,
+"stable": 0
+},
+{
+"phrase": "luminous points",
+"voice": "history",
+"z": 1.27,
+"stable": 0
+}
+]
+},
+"edges": []
+},
+{
+"step": 7,
+"act": "A world of ice",
+"year": "1979",
+"stage": "record",
+"kind": "image",
+"carry": null,
+"old": "",
+"new": "a thin ice crust overlying water",
+"story": "In 1979 Voyager 2 took the first close picture. Europa looked like a pale ball covered in cracks. Scientists wondered if the ice was a thin crust with water underneath.",
+"why": "Now it looked like a real place. And water made people think of life.",
+"line": "NASA / JPL, Voyager 2, 1979 — 'the first close look ever obtained' of Europa",
+"src": "img/almost/7.png?v=202611111327",
+"orig": "img/almost/orig/7.jpg",
+"text": "ARC-1979-A79-7087. P-21758 BW Range: 246,000 kilometers (152,000 miles) This picture by Voyager 2 is the first close look ever obtained of Jupiter's satellite, Europa. The linear crack-like features had been seen from a much greater distance by Voyager 1 but this image provides a resolution of about four kilometers (2.5 miles). The complicated linear features appear even more like cracks or huge fractures in these images. Also seen are somewhat darker mottled regions which appear to have a slightly pitted appearance, perhaps due to small scale craters. No large craters (more than five kilometers in diameter) are easily identifiable in the Europa photographs to date, suggesting that this satellite has a young surface relative to Ganymede and Callisto, although not perhaps as young as Io's. Various models for Europa's structure will be tested during analysis of these images, including the possibility that the surface is a thin ice crust overlying water or softer ice and that the fracture systems seen are breaks in that crust. Resurfacing mechanisms such as production of fresh ice or snow along the cracks and cold glacier-like flows are being considered as possibilities for removing evidence of impact events. Europa thus appears to truly be a satellite with many properties intermediate between Ganymede and Io.",
+"credit": "NASA · public domain",
+"source": "https://images.nasa.gov/details/ARC-1979-A79-7087",
+"machine": {
+"voice": "press",
+"z": 1.22,
+"all": {
+"history": 1.14,
+"science": 0.98,
+"press": 1.22,
+"imagination": 1.1
+},
+"stable": 3,
+"of": 5,
+"clear": false,
+"top": [
+{
+"phrase": "great globe",
+"voice": "history",
+"z": 2.14,
+"stable": 5
+},
+{
+"phrase": "global ocean",
+"voice": "press",
+"z": 1.5,
+"stable": 0
+},
+{
+"phrase": "reddish star",
+"voice": "imagination",
+"z": 1.47,
+"stable": 0
+}
+]
+},
+"edges": []
+},
+{
+"step": 8,
+"act": "A world of ice",
+"year": "1997",
+"stage": "record",
+"kind": "image",
+"carry": null,
+"old": "",
+"new": "not intensified",
+"story": "In December 1997 the Galileo spacecraft flew about 200 km above Europa. It took pictures and measured things. At the time, scientists found nothing unusual in the measurements.",
+"why": "The data went into an archive. Nobody knew what it might show later.",
+"line": "Galileo spacecraft, E12 flyby, 16 December 1997 — a frame taken minutes after closest approach (12:04 SCET)",
+"src": "img/almost/8.png?v=202611111327",
+"orig": "img/almost/orig/8.jpg",
+"text": "Frame 12E0043, 1997-12-16 12:04:02 SCET, 23 m/px, Argadnel Regio",
+"credit": "NASA/JPL, Galileo SSI (PDS) · public domain",
+"source": "records.html#flyby",
+"machine": {
+"voice": "press",
+"z": 1.04,
+"all": {
+"history": 0.69,
+"science": 1.02,
+"press": 1.04,
+"imagination": 0.81
+},
+"stable": 2,
+"of": 5,
+"clear": false,
+"top": [
+{
+"phrase": "native creatures",
+"voice": "imagination",
+"z": 2.04,
+"stable": 5
+},
+{
+"phrase": "alien monolith",
+"voice": "imagination",
+"z": 1.65,
+"stable": 0
+},
+{
+"phrase": "varied landscape",
+"voice": "press",
+"z": 1.36,
+"stable": 0
+}
+]
+},
+"edges": [
+{
+"src": "Kurth et al. 2001 (PSS)",
+"dst": "Galileo E12 Europa flyby",
+"stance": "uses",
+"change": "PWS read at 1202: no upper hybrid intensification",
+"confirmed": true
+}
+]
+},
+{
+"step": 9,
+"act": "Something rising",
+"year": "2013",
+"stage": "reading",
+"kind": "image",
+"carry": null,
+"old": "consistent with",
+"new": "first strong evidence",
+"story": "In 2012 the Hubble telescope saw a faint glow over Europa's south pole. The scientists said it was 'consistent with' water vapour. NASA called it 'the first strong evidence' of plumes.",
+"why": "Each time the finding was repeated, it sounded more certain.",
+"line": "Roth et al., Science, 2013–14 → NASA graphic, 2013",
+"src": "img/almost/9.png?v=202611111327",
+"orig": "img/almost/orig/9.jpg",
+"text": "Water Vapor Over Europa. This graphic shows the location of water vapor detected over Europa south pole in observations taken by NASA Hubble Space Telescope in December 2012. This is the first strong evidence of water plumes erupting off Europa surface.",
+"credit": "NASA · public domain",
+"source": "https://images.nasa.gov/details/PIA17660",
+"machine": {
+"voice": "history",
+"z": 1.06,
+"all": {
+"history": 1.06,
+"science": 0.38,
+"press": 0.31,
+"imagination": 0.57
+},
+"stable": 5,
+"of": 5,
+"clear": true,
+"top": [
+{
+"phrase": "fixed star",
+"voice": "history",
+"z": 2.15,
+"stable": 3
+},
+{
+"phrase": "reddish star",
+"voice": "imagination",
+"z": 1.77,
+"stable": 2
+},
+{
+"phrase": "great globe",
+"voice": "history",
+"z": 1.56,
+"stable": 0
+}
+]
+},
+"edges": [
+{
+"src": "Roth et al. 2014 (Science)",
+"dst": "Hubble observations of Europa (Nov–Dec 2012)",
+"stance": "uses",
+"change": "One detection",
+"confirmed": false
+}
+]
+},
+{
+"step": 10,
+"act": "Something rising",
+"year": "2013",
+"stage": "retelling",
+"kind": "image",
+"carry": null,
+"old": "",
+"new": "artist concept",
+"story": "No camera could show the plume clearly. So an artist painted one: a tall jet of water rising from the ice.",
+"why": "Many people remember the painting, not the data.",
+"line": "NASA, the same release — 'artist concept'",
+"src": "img/almost/10.png?v=202611111327",
+"orig": "img/almost/orig/10.jpg",
+"text": "Artist Concept of Europa Water Vapor Plume. This is an artist concept of a plume of water vapor thought to be ejected off the frigid, icy surface of the Jovian moon Europa, located about 500 million miles 800 million kilometers from the sun.",
+"credit": "NASA · public domain",
+"source": "https://images.nasa.gov/details/PIA17659",
+"machine": {
+"voice": "science",
+"z": 0.72,
+"all": {
+"history": -0.23,
+"science": 0.72,
+"press": 0.49,
+"imagination": 0.42
+},
+"stable": 5,
+"of": 5,
+"clear": true,
+"top": [
+{
+"phrase": "another world",
+"voice": "imagination",
+"z": 1.62,
+"stable": 4
+},
+{
+"phrase": "liquid water",
+"voice": "science",
+"z": 1.36,
+"stable": 1
+},
+{
+"phrase": "habitable world",
+"voice": "press",
+"z": 0.92,
+"stable": 0
+}
+]
+},
+"edges": []
+},
+{
+"step": 11,
+"act": "Something rising",
+"year": "2016",
+"stage": "retelling",
+"kind": "image",
+"carry": null,
+"old": "tentative",
+"new": "suspected",
+"story": "In 2016 another team saw possible plumes in 3 of 10 Hubble images. They called the evidence 'tentative'. NASA's news called them 'suspected plumes'.",
+"why": "The careful word was dropped when the news went out.",
+"line": "Sparks et al., 2016 → NASA release, 2016",
+"src": "img/almost/11.png?v=202611111327",
+"orig": "img/almost/orig/11.jpg",
+"text": "Jupiter’s moon Europa. This composite image shows suspected plumes of water vapor erupting at the 7 o’clock position off the limb of Jupiter’s moon Europa. The plumes, photographed by NASA’s Hubble’s Space Telescope Imaging Spectrograph, were seen in silhouette as the moon passed in front of Jupiter. Hubble’s ultraviolet sensitivity allowed for the features -- rising over 100 miles (160 kilometers) above Europa’s icy surface -- to be discerned. The water is believed to come from a subsurface ocean on Europa. The Hubble data were taken on January 26, 2014. The image of Europa, superimposed on the Hubble data, is assembled from data from the Galileo and Voyager missions.",
+"credit": "NASA · public domain",
+"source": "https://images.nasa.gov/details/europa02-photoa-plumes1042x1042-160919",
+"machine": {
+"voice": "history",
+"z": 1.06,
+"all": {
+"history": 1.06,
+"science": 1.0,
+"press": 1.02,
+"imagination": 0.72
+},
+"stable": 1,
+"of": 5,
+"clear": false,
+"top": [
+{
+"phrase": "great globe",
+"voice": "history",
+"z": 1.96,
+"stable": 3
+},
+{
+"phrase": "global ocean",
+"voice": "press",
+"z": 1.69,
+"stable": 2
+},
+{
+"phrase": "fixed star",
+"voice": "history",
+"z": 1.52,
+"stable": 0
+}
+]
+},
+"edges": [
+{
+"src": "NASA Goddard / STScI: Hubble directly images possible plumes on Europa",
+"dst": "Sparks et al. 2016 (ApJ 829): Probing for evidence of plumes on Europa with HST/STIS",
+"stance": "simplifies",
+"change": "'Suspected plumes'; drops 'tentative'",
+"confirmed": true
+}
+]
+},
+{
+"step": 12,
+"act": "Looking back",
+"year": "2018",
+"stage": "reading",
+"kind": "image",
+"carry": 8,
+"old": "",
+"new": "pass through a plume",
+"story": "In 2018 scientists went back to the 1997 data and read it in a new way: maybe Galileo had flown right through a plume. An artist drew the spacecraft doing just that.",
+"why": "The data had not changed. The question had.",
+"line": "Jia et al., Nature Astronomy, 2018 → JPL 'Old data reveal new evidence', May 2018",
+"src": "img/almost/12.png?v=202611111327",
+"orig": "img/almost/orig/12.jpg",
+"text": "Europa Scene: Plume, Galileo, Magnetic Field (Artist's Concept). Artist's illustration of Jupiter and Europa (in the foreground) with the Galileo spacecraft after its pass through a plume erupting from Europa's surface.  A new computer simulation gives us an idea of how the magnetic field interacted with a plume. The magnetic field lines (depicted in blue) show how the plume interacts with the ambient flow of Jovian plasma. The red colors on the lines show more dense areas of plasma.  https://photojournal.jpl.nasa.gov/catalog/PIA21922",
+"credit": "NASA · public domain",
+"source": "https://images.nasa.gov/details/PIA21922",
+"machine": {
+"voice": "imagination",
+"z": 0.43,
+"all": {
+"history": 0.36,
+"science": -0.15,
+"press": 0.35,
+"imagination": 0.43
+},
+"stable": 3,
+"of": 5,
+"clear": false,
+"top": [
+{
+"phrase": "reddish star",
+"voice": "imagination",
+"z": 1.45,
+"stable": 3
+},
+{
+"phrase": "habitable world",
+"voice": "press",
+"z": 1.23,
+"stable": 2
+},
+{
+"phrase": "great globe",
+"voice": "history",
+"z": 0.9,
+"stable": 0
+}
+]
+},
+"edges": [
+{
+"src": "JPL: Old Data Reveal New Evidence of Europa Plumes",
+"dst": "Jia et al. 2018 (Nature Astronomy)",
+"stance": "simplifies",
+"change": "Restates the paper: plumes \"may be\" venting",
+"confirmed": true
+}
+]
+},
+{
+"step": 13,
+"act": "Looking back",
+"year": "2019",
+"stage": "retelling",
+"kind": "image",
+"carry": null,
+"old": "largely quiescent",
+"new": "confirm water vapor",
+"story": "In October 2019 Bill Nye talked about the Europa Clipper mission on a big stage. The screen behind him asked 'Where did we come from?'. A few weeks later a headline said scientists 'confirm water vapor'. A telescope had seen it on one night out of 17.",
+"why": "One night out of 17 became the headline.",
+"line": "NASA / Aubrey Gemignani, 70th International Astronautical Congress, 23 Oct 2019 · Paganini et al. 2019 → phys.org, Nov 2019",
+"src": "img/almost/13.png?v=202611111327",
+"orig": "img/almost/orig/13.jpg",
+"text": "70th International Astronautical Congress. Bill Nye, Chief Executive Officer, The Planetary Society, speaks during a session titled, “Europa Clipper: Making a Mission to Understand Our Place in the Universe” at the 70th International Astronautical Congress, Wednesday, Oct. 23, 2019 at the Walter E. Washington Convention Center in Washington. Photo credit: (NASA/Aubrey Gemignani)",
+"credit": "NASA · public domain",
+"source": "https://images.nasa.gov/details/NHQ201910230067",
+"machine": {
+"voice": "press",
+"z": -0.45,
+"all": {
+"history": -1.11,
+"science": -0.65,
+"press": -0.45,
+"imagination": -0.84
+},
+"stable": 5,
+"of": 5,
+"clear": false,
+"top": [
+{
+"phrase": "habitable world",
+"voice": "press",
+"z": 0.39,
+"stable": 2
+},
+{
+"phrase": "global ocean",
+"voice": "press",
+"z": 0.14,
+"stable": 3
+},
+{
+"phrase": "another world",
+"voice": "imagination",
+"z": 0.1,
+"stable": 0
+}
+]
+},
+"edges": [
+{
+"src": "phys.org / NASA: NASA scientists confirm water vapor on Europa",
+"dst": "Paganini et al. 2019 (Nature Astronomy): A measurement of water vapour amid a largely quiescent environment on Europa",
+"stance": "simplifies",
+"change": "'Largely quiescent' becomes 'confirm water vapor'",
+"confirmed": true
+}
+]
+},
+{
+"step": 14,
+"act": "Wanting to go",
+"year": "2022",
+"stage": "wish",
+"kind": "image",
+"carry": null,
+"old": "",
+"new": "not a life detection mission",
+"story": "NASA built a new spacecraft, Europa Clipper, to fly past Europa many times. It launched in October 2024 and should reach Jupiter in 2030. NASA says it is 'not a life detection mission'.",
+"why": "People wanted to see more, so they built a machine to look. Many still hope it will find life.",
+"line": "NASA / JPL, Europa Clipper lifted into the clean room, 2022; NASA mission FAQ",
+"src": "img/almost/14.png?v=202611111327",
+"orig": "img/almost/orig/14.jpg",
+"text": "The Lift: NASA's Europa Clipper Moves Into Position. Engineers and technicians use a crane to lift the main body of NASA's Europa Clipper spacecraft and position it in the High Bay 1 clean room of the Spacecraft Assembly Facility at the agency's Jet Propulsion Laboratory in Southern California. Standing 10 feet (3 meters) high and 5 feet (1.5 meters) wide, the core will be the focus of attention as the spacecraft is assembled for its launch to Jupiter's moon Europa in October 2024.  Europa Clipper will conduct nearly 50 flybys of the icy Jovian moon Europa, which scientists are confident harbors an internal ocean containing twice as much water as Earth's oceans combined. The moon may currently have conditions suitable for supporting life. The spacecraft's nine science instruments, plus a gravity science investigation, will gather data on the moon's atmosphere, surface, and interior – information that scientists will use to gauge the depth and salinity of the ocean, the thickness of the ice crust, and potential plumes that may be venting subsurface water into space.  https://photojournal.jpl.nasa.gov/catalog/PIA25491",
+"credit": "NASA · public domain",
+"source": "https://images.nasa.gov/details/PIA25491",
+"machine": {
+"voice": "imagination",
+"z": -0.33,
+"all": {
+"history": -0.6,
+"science": -0.72,
+"press": -0.66,
+"imagination": -0.33
+},
+"stable": 5,
+"of": 5,
+"clear": false,
+"top": [
+{
+"phrase": "research station",
+"voice": "imagination",
+"z": 1.12,
+"stable": 5
+},
+{
+"phrase": "reddish star",
+"voice": "imagination",
+"z": 0.02,
+"stable": 0
+},
+{
+"phrase": "fixed star",
+"voice": "history",
+"z": -0.07,
+"stable": 0
+}
+]
+},
+"edges": [
+{
+"src": "NASA Europa Clipper mission FAQ",
+"dst": "Europa Clipper: Jupiter orbit from 11 Apr 2030; prime mission to ~2034; 49 flybys",
+"stance": "cites",
+"change": "'Could support life' (NASA) vs 'search for life' (public)",
+"confirmed": false
+}
+]
+},
+{
+"step": 15,
+"act": "Wanting to go",
+"year": "2023",
+"stage": "wish",
+"kind": "image",
+"carry": null,
+"old": "",
+"new": "does not rule out",
+"story": "In 2023 engineers tested the legs of a lander that might set down on Europa one day. The same year the Webb telescope looked and saw no plume. The scientists wrote that this 'does not rule out a plume'.",
+"why": "The question is still open, so people keep planning to go.",
+"line": "NASA / JPL-Caltech, Europa lander test, Aug 2023 · ESA / Webb, 2023",
+"src": "img/almost/15.png?v=202611111327",
+"orig": "img/almost/orig/15.jpg",
+"text": "Testing Hardware for Potential Future Landing on Europa. On Aug. 17 and 18, 2023, engineers at NASA's Jet Propulsion Laboratory in Southern California tested the landing system for a proposed future mission that would touch down on Jupiter's icy moon Europa. This system for the proposed Europa Lander is an evolution of hardware used on previous NASA lander missions. It includes the architecture used for the \"sky crane maneuver\" that helped lower NASA's Curiosity and Perseverance rovers onto the Martian surface, which would give the lander the stability it needs during touchdown. Although this landing architecture was developed with Europa as the target, it could be adapted for use at other moons and celestial bodies with challenging terrain.  Four bridles, suspended from an overhead simulated propulsive descent stage, maintain a level lander body. The four legs conform passively to the terrain they encounter as the lander body continues to descend toward the surface. Each leg consists of a four-bar linkage mechanism that controls the leg's pose before and during landing. The legs are preloaded downward with a constant force spring to help them rearrange and compress the surface they encounter prior to landing, giving them extra traction and stability during and after the landing event.  Acting like a skid plate, the belly pan provides the underside of the spacecraft with protection from potentially harmful terrain. The belly pan also resists shear motion on the terrain it interacts with. Once the belly pan contacts the surface, sensors trigger a mechanism that quickly locks the legs' \"hip\" and \"knee\" rotary joints, resulting in a table-like stance. At this point, the job of ensuring lander stability shifts from the bridles to the legs. This shift keeps the lander level after the bridles are unloaded.  In the event the belly pan does not encounter terrain during the touchdown process, sensors in each leg can also declare touchdown. After the leg joints lock, the belly pan would be suspended above the landed terrain, and the lander would be supported only by the four legs.  Not pictured in the video is the period after the bridles are offloaded and flyaway is commanded. The bridles would then be cut, and the hovering propulsive stage would fly away, leaving the lander in a stable stance on the surface.  Movie available at https://photojournal.jpl.nasa.gov/catalog/PIA26010",
+"credit": "NASA · public domain",
+"source": "https://images.nasa.gov/details/PIA26010",
+"machine": {
+"voice": "science",
+"z": -0.44,
+"all": {
+"history": -0.69,
+"science": -0.44,
+"press": -0.66,
+"imagination": -0.45
+},
+"stable": 3,
+"of": 5,
+"clear": false,
+"top": [
+{
+"phrase": "research station",
+"voice": "imagination",
+"z": 0.39,
+"stable": 5
+},
+{
+"phrase": "reddish star",
+"voice": "imagination",
+"z": -0.11,
+"stable": 0
+},
+{
+"phrase": "subsurface ocean",
+"voice": "science",
+"z": -0.16,
+"stable": 0
+}
+]
+},
+"edges": [
+{
+"src": "ESA/Webb weic2323",
+"dst": "Webb NIRSpec spectra of Europa",
+"stance": "uses",
+"change": "No plume activity seen; 'does not rule out a plume'",
+"confirmed": true
+}
+]
+},
+{
+"step": 16,
+"act": "Coda · Not yet",
+"year": "1982",
+"stage": "wish",
+"kind": "image",
+"carry": null,
+"old": "",
+"new": "except Europa",
+"story": "Back in 1982, a novel imagined life under the ice, and a warning: 'All these worlds are yours – except Europa. Attempt no landing there.'",
+"why": "Wanting to go has always come with a little fear.",
+"line": "Arthur C. Clarke, 2010: Odyssey Two, 1982 — cover image from its Wikipedia article (non-free, local viewing only)",
+"src": "img/almost/16.png?v=202611111327",
+"orig": "img/almost/orig/16.jpg",
+"text": "2010: Odyssey Two. 1982 science fiction novel by Arthur C. Clarke. The Leonov crewmembers think the Chinese are on a one-way trip due to its speed, but Floyd surmises that due to the large water content of Europa they intend to land there and use the water content to refuel. The Tsien's daring mission ends in failure, when it is destroyed by an indigenous lifeform on Europa. He then returns to the Jupiter system to explore beneath the ice of Europa, where he finds aquatic lifeforms, and under the clouds of Jupiter, where he discovers gaseous life-forms.",
+"credit": "Cover as shown in the work's Wikipedia article · non-free, local viewing only",
+"source": "https://en.wikipedia.org/wiki/2010:_Odyssey_Two",
+"machine": {
+"voice": "press",
+"z": -1.28,
+"all": {
+"history": -1.44,
+"science": -1.29,
+"press": -1.28,
+"imagination": -1.4
+},
+"stable": 1,
+"of": 5,
+"clear": false,
+"top": [
+{
+"phrase": "another world",
+"voice": "imagination",
+"z": -0.25,
+"stable": 3
+},
+{
+"phrase": "alien monolith",
+"voice": "imagination",
+"z": -0.37,
+"stable": 1
+},
+{
+"phrase": "great globe",
+"voice": "history",
+"z": -0.47,
+"stable": 0
+}
+]
+},
+"edges": []
+},
+{
+"step": 17,
+"act": "Coda · Not yet",
+"year": "2026",
+"stage": "retelling",
+"kind": "image",
+"carry": null,
+"old": "",
+"new": "one more retelling",
+"story": "This page is one more retelling. I picked these pictures and wrote these words. A computer looked at the pictures too; what it saw is in green.",
+"why": "Every retelling keeps something and adds something. Following how Europa is retold helps me ask why we want to see it so much.",
+"line": "Yinuo Liu, Cascade, 2026 — every picture of this page, again",
+"src": "img/almost/17.png?v=202611111327",
+"orig": null,
+"text": "This page is one more retelling. I picked these pictures and wrote these words. A computer looked at the pictures too; what it saw is in green.",
+"credit": "Yinuo Liu, Cascade, 2026 — every picture of this page, again",
+"source": "",
+"machine": {
+"top": [
+{
+"phrase": "faint stars",
+"voice": "history",
+"z": 1.5,
+"stable": 4
+},
+{
+"phrase": "native creatures",
+"voice": "imagination",
+"z": 1.47,
+"stable": 0
+},
+{
+"phrase": "fixed star",
+"voice": "history",
+"z": 1.31,
+"stable": 1
+}
+],
+"voice": null,
+"clear": false,
+"all": {},
+"stable": 0,
+"of": 5
+},
+"edges": []
+}
+]
+}

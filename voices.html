@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Voices — Atlas v0</title>
+<link rel="stylesheet" href="atlas.css?v=1209v">
+<script src="bundle.js"></script>
+<script src="tour.js?v=1209v"></script>
+<link rel="stylesheet" href="voices.css?v=8">
+</head>
+<body>
+<div id="stage" aria-label="Five public voices and the science they sit near">
+  <canvas id="dots"></canvas>
+</div>
+<div id="hover" hidden></div>
+<div id="vnote"></div>
+<aside id="echo" hidden aria-live="polite"></aside>
+<aside id="plume" hidden aria-label="The plume, chapter by chapter"></aside>
+
+<nav id="panel" class="folded">
+  <div class="row head"><span>Atlas v0</span><button id="fold" aria-label="Collapse panel">+</button></div>
+  <div class="body">
+    <a class="page" href="index.html">Brief</a>
+    <a class="page" href="records.html">Records</a>
+    <a class="page" href="fiction.html">Fiction</a>
+    <a class="page current" href="voices.html" aria-current="page">Voices</a>
+    <a class="page" href="almost.html">Cascade</a>
+    <div class="sub" id="states">
+      <div class="grp" title="what a text model keeps apart and what it brings together">model · text</div>
+      <button data-state="said">1 how it is said</button>
+      <button data-state="about">2 what it is about</button>
+      <button data-state="plume">3 the plume</button>
+      <button data-state="echo">4 echo</button>
+    </div>
+    <div class="row zoom"><span>zoom</span><button id="zout" aria-label="Zoom out">−</button><button id="zin" aria-label="Zoom in">+</button><button id="zfit" aria-label="Fit">fit</button></div>
+  </div>
+</nav>
+
+<div id="overlay" hidden><div class="box" role="dialog" aria-modal="true"><div id="ov"></div></div></div>
+
+<script src="voices.js?v=10"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Film — Cascade</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+  video { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #000; }
+  .miss { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); background: #b8ff2e; color: #0b0b0b;
+    font: 700 10px/1 "SF Mono", Menlo, monospace; letter-spacing: .1em; padding: 4px 6px 3px; }
+</style>
+<script src="tour.js?v=1209v"></script>
+</head>
+<body>
+<!-- the film: put the final export next to this file as film.mp4.  p = pause / play -->
+<video id="v" src="film.mp4" playsinline preload="auto"></video>
+<script>
+  const v = document.getElementById("v");
+  v.addEventListener("ended", () => window.tourNext());
+  // browsers may refuse to start a film with sound on their own: then a click, space or p starts it
+  v.play().catch(() => {});
+  document.addEventListener("click", () => v.paused ? v.play() : v.pause());
+  v.addEventListener("error", () => { const s = document.createElement("span"); s.className = "miss"; s.textContent = "FILM.MP4"; document.body.appendChild(s); });
+  addEventListener("keydown", e => { if (e.key === "p" || e.key === " ") { e.preventDefault(); v.paused ? v.play() : v.pause(); }
+    if (e.key === "f") document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen(); });
+</script>
+</body>
+</html>

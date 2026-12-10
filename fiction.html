@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fiction — Atlas v0</title>
+<link rel="stylesheet" href="atlas.css?v=1209v">
+<script src="bundle.js"></script>
+<script src="tour.js?v=1209v"></script>
+<link rel="stylesheet" href="fiction.css?v=5">
+<script src="fiction.js?v=6" defer></script>
+</head>
+<body>
+<main id="fiction-stage" aria-label="Fiction archive">
+  <div id="fiction-sheet"></div>
+  <p id="fiction-status" role="status">Loading works…</p>
+</main>
+<div id="hover" hidden></div>
+
+<nav id="panel" class="folded" aria-label="Atlas navigation">
+  <div class="row head"><span>Atlas v0</span><button id="fold" type="button" aria-label="Collapse panel" aria-controls="fiction-panel" aria-expanded="false">+</button></div>
+  <div class="body" id="fiction-panel">
+    <a class="page" href="index.html">Brief</a>
+    <a class="page" href="records.html">Records</a>
+    <a class="page current" href="fiction.html" aria-current="page">Fiction</a>
+    <div class="sub" id="fiction-orders" aria-label="Arrange works">
+      <button type="button" data-order="year" class="on" aria-pressed="true">by year</button>
+      <button type="button" data-order="medium" aria-pressed="false">by medium</button>
+    </div>
+    <a class="page" href="voices.html">Voices</a>
+    <a class="page" href="almost.html">Cascade</a>
+    <div class="count" id="fiction-count" aria-live="polite"></div>
+  </div>
+</nav>
+
+<dialog id="fiction-detail" aria-labelledby="fiction-title">
+  <div id="ov">
+    <button type="button" class="x" id="fiction-close" aria-label="Close details" autofocus>×</button>
+    <div class="fiction-sequence" id="fiction-sequence">
+      <figure class="fiction-art" id="fiction-art"></figure>
+      <figure class="fiction-evidence" id="fiction-evidence" aria-label="Europa in the work"></figure>
+    </div>
+    <div class="fiction-entry">
+      <div class="fiction-title-row">
+        <h2 id="fiction-title"></h2>
+        <button type="button" id="fiction-replay">Replay</button>
+      </div>
+      <p class="note" id="fiction-scene-location"></p>
+      <p class="lede" id="fiction-scene-note"></p>
+      <p class="fiction-sources"><a id="fiction-scene-source" target="_blank" rel="noopener">Scene source ↗</a></p>
+      <details class="fiction-catalogue">
+        <summary>Catalogue entry</summary>
+        <p class="lede" id="fiction-description"></p>
+        <p class="note" id="fiction-meta"></p>
+        <h3>Europa in the Wikipedia article</h3>
+        <div id="fiction-excerpts"></div>
+        <p class="note" id="fiction-review"></p>
+        <a id="fiction-source" target="_blank" rel="noopener">Wikipedia article revision ↗</a>
+      </details>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>

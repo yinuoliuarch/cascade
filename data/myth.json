@@ -1,0 +1,44 @@
+{
+ "I": {
+  "src": "img/myth/I.jpg",
+  "what": "Coin of Sidon: Europa on the bull (illustration in S. Gaselee, Achilles Tatius, Loeb Classical Library 45, 1917)",
+  "credit": "Wikimedia Commons, public domain",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Sidonian_coin_-_Rape_of_Europa_(cropped).jpg"
+ },
+ "II": {
+  "src": "img/myth/II.jpg",
+  "what": "The Rape of Europa, workshop of Hendrick Goltzius / Franco Estius, 1615 (Rijksdienst voor het Cultureel Erfgoed NK1372-A)",
+  "credit": "Rijksdienst voor het Cultureel Erfgoed, via Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Rape_of_Europe_after_Hendrick_Goltzius_Rijksdienst_voor_het_Cultureel_Erfgoed_NK1372-A.jpg"
+ },
+ "III": {
+  "src": "img/myth/III.jpg",
+  "what": "Cadmus asks the oracle at Delphi what to do now that he cannot find his sister Europa; Ovid's Metamorphoses series, 1615 (Rijksmuseum RP-P-1882-A-6383)",
+  "credit": "Rijksmuseum",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cadmus_vraagt_het_orakel_van_Delphi_wat_hem_te_doen_staat_nu_hij_zijn_zuster_Europa_niet_heeft_kunnen_vinden_Ovidius%27_Metamorfosen_(serietitel),_RP-P-1882-A-6383.jpg"
+ },
+ "IV": {
+  "src": "img/myth/IV.jpg",
+  "what": "Cadmus kills the dragon; Ovid's Metamorphoses series, 1615 (Rijksmuseum RP-P-1882-A-6385)",
+  "credit": "Rijksmuseum",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cadmus_doodt_de_draak_Ovidius%27_Metamorfosen_(serietitel),_RP-P-1882-A-6385.jpg"
+ },
+ "V": {
+  "src": "img/myth/V.jpg",
+  "what": "Europa on the bull, red-figure vase by the Berlin Painter, c. 480 BCE (Tarquinia, Museo Archeologico Nazionale RC 7456); photograph by ArchaiOptix",
+  "credit": "ArchaiOptix, CC BY-SA 4.0, via Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Berlin_Painter_-_ARV_206_126_-_Europa_on_the_bull_-_woman_running_-_Tarquinia_MAN_RC_7456_-_01.jpg"
+ },
+ "VI": {
+  "src": "img/myth/VI.jpg",
+  "what": "Theseus and Ariadne (Ariadne, daughter of Minos, granddaughter of Europa); Ovid's Metamorphoses series, 1602–1607 (Rijksmuseum RP-P-OB-15.870)",
+  "credit": "Rijksmuseum",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Theseus_en_Ariadne_Metamorfosen_van_Ovidius_(serietitel),_RP-P-OB-15.870.jpg"
+ }
+}

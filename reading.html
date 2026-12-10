@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Machine reading — Atlas</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="deck.css"><script src="bundle.js"></script><script src="tour.js?v=1209v"></script>
+<style>
+  #c { position: fixed; inset: 0; }
+  .cell { position: absolute; background: #000 center / cover no-repeat; opacity: 0; transition: opacity .5s; cursor: pointer; }
+  .cell.on { opacity: 1; }
+  .cell.im::after { content: ""; position: absolute; inset: 0; background: var(--accent); mix-blend-mode: multiply; opacity: 0; transition: opacity .6s; }
+  .cell.im.on::after { opacity: 1; }
+  .cell.im.on { box-shadow: 0 0 0 1px var(--accent); }
+  .lv { position: absolute; transform: translateY(-50%); text-align: right; }
+  .row { position: absolute; display: flex; align-items: center; gap: 8px; transform: translateY(-50%); opacity: 0; transition: opacity .5s; }
+  .row.on { opacity: 1; }
+  .bar { height: 6px; background: var(--accent); }
+  .num { font: 700 12px/1 "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  .big { position: fixed; font: 800 13vh/.8 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: -.04em; }
+  .big small { font-size: .3em; letter-spacing: -.01em; margin-left: .1em; }
+  .tags { position: fixed; left: 4vw; top: 4vh; display: flex; gap: 6px; }
+</style></head>
+<body>
+<div class="tags"><span class="lbl">machine reading</span><span class="lbl acc fade" id="k">imagination</span></div>
+<div id="c"></div>
+<span class="lbl" id="hover" hidden></span>
+<script>
+fetch("data/zoom.json").then(r => r.json()).then(Z => {
+  const c = document.getElementById("c"), hov = document.getElementById("hover");
+  const mk = (t, cls, h) => { const e = document.createElement(t); if (cls) e.className = cls; if (h != null) e.innerHTML = h; c.appendChild(e); return e; };
+  const F = Z.frames, NL = Z.levels.length, IM = i => Z.groups[i] === "imagination";
+  const top1 = z => z.reduce((t, v, k) => v > z[t] ? k : t, 0);
+  // columns: the 20 frames (closest record left, farthest right); rows: enlargement, going down
+  const L = innerWidth * .1, R = innerWidth * .78, T = innerHeight * .14, B = innerHeight * .8, gap = 3;
+  const s = Math.floor(Math.min((R - L - gap * (F.length - 1)) / F.length, (B - T - gap * (NL - 1)) / NL));
+  const x0 = L + (R - L - (s * F.length + gap * (F.length - 1))) / 2;
+  const rowY = r => T + r * (s + gap);
+  const counts = [];
+  Z.levels.forEach((f, r) => {
+    const lv = mk("span", "note lv", (1 / f).toFixed(1).replace(".0", "") + "×"); lv.style.right = innerWidth - x0 + 10 + "px"; lv.style.top = rowY(r) + s / 2 + "px";
+    let n = 0;
+    F.forEach((fr, col) => {
+      const L_ = fr.levels[r], w = top1(L_.z), im = IM(w); if (im) n++;
+      const e = mk("div", "cell" + (im ? " im" : ""));
+      Object.assign(e.style, { left: x0 + col * (s + gap) + "px", top: rowY(r) + "px", width: s + "px", height: s + "px",
+        backgroundImage: `url(img/ssi/512/${fr.k}.jpg)`, backgroundSize: (100 / f) + "%" });
+      e.onmouseenter = () => { hov.textContent = `${Z.words[w]}, ${L_.km.toFixed(1)} km`; hov.hidden = false; };
+      e.onmousemove = ev => { hov.style.left = ev.clientX + 12 + "px"; hov.style.top = ev.clientY + 12 + "px"; };
+      e.onmouseleave = () => hov.hidden = true;
+      e.onclick = () => location.href = "records.html#scale";
+      e.dataset.r = r;
+    });
+    counts.push(n);
+    const row = mk("div", "row", `<span class="bar" style="width:${n * 9}px"></span><span class="num">${n}</span>`);
+    row.style.left = x0 + F.length * (s + gap) + 14 + "px"; row.style.top = rowY(r) + s / 2 + "px"; row.dataset.r = r;
+  });
+  const big = mk("div", "big fade", `${counts[0]} → ${counts[NL - 1]}<small>/ ${F.length}</small>`);
+  big.style.left = x0 + "px"; big.style.top = rowY(NL) + 18 + "px";
+  // one row at a time, downward
+  for (let r = 0; r < NL; r++) setTimeout(() => {
+    c.querySelectorAll(`[data-r="${r}"]`).forEach(e => e.classList.add("on"));
+    if (r === 0) document.getElementById("k").classList.add("on");
+  }, 400 + r * 900);
+  setTimeout(() => big.classList.add("on"), 400 + NL * 900 + 300);
+});
+</script>
+</body></html>
