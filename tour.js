@@ -14,6 +14,7 @@
     let i = SECTIONS.indexOf(f + h);
     if (i < 0 && f === "records.html" && !h) i = SECTIONS.indexOf("records.html#time");
     if (i < 0) i = SECTIONS.indexOf(f);
+    if (i < 0 && f === "index.html") return -1;        // the brief: ↓ starts the tour with the film
     if (i < 0) { try { i = +sessionStorage.getItem("tour") } catch (e) { i = 0 } }
     return isNaN(i) ? 0 : i;
   };

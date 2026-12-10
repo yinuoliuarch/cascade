@@ -1,7 +1,7 @@
 // Cascade, final presentation (Dec 2026).  → / space next, ← back, r replay, f fullscreen, h frame, n notes, p pause film
 (async () => {
   const { D, Z, R } = window.CASCADE_DATA;          // bundled in final_data.js, so the page opens without a server
-  const FILM = "film.mp4";                     // drop the final export here, next to final.html
+  const FILM = "../film.mp4";                   // drop the final export here, next to final.html
   const tile = (k, s = 160) => `../img/ssi/${s}/${k}.jpg`;
   const stage = document.getElementById("stage"), idx = document.getElementById("idx"), notes = document.getElementById("notes");
   const el = (tag, cls, parent, html) => { const e = document.createElement(tag); if (cls) e.className = cls;
